@@ -1,0 +1,71 @@
+{
+  "test": {
+    "ink": {
+      "correct": 1743,
+      "accuracy": 0.7565104166666666,
+      "valid": 2298
+    },
+    "release": {
+      "correct": 1981,
+      "accuracy": 0.8598090277777778,
+      "valid": 2304
+    },
+    "ridge_export": {
+      "correct": 2015,
+      "accuracy": 0.8745659722222222,
+      "valid": 2304
+    },
+    "n": 2304,
+    "delta": 0.014756944444444444,
+    "interval": [
+      0.0018290445411283053,
+      0.028121046257010746
+    ]
+  },
+  "extra": {
+    "ink": {
+      "correct": 1182,
+      "accuracy": 0.76953125,
+      "valid": 1529
+    },
+    "release": {
+      "correct": 1342,
+      "accuracy": 0.8736979166666666,
+      "valid": 1536
+    },
+    "ridge_export": {
+      "correct": 1370,
+      "accuracy": 0.8919270833333334,
+      "valid": 1534
+    },
+    "n": 1536,
+    "delta": 0.018229166666666668,
+    "interval": [
+      0.0025736729962082074,
+      0.034121453648835134
+    ]
+  },
+  "challenge": {
+    "ink": {
+      "correct": 85,
+      "accuracy": 0.8854166666666666,
+      "valid": 95
+    },
+    "release": {
+      "correct": 95,
+      "accuracy": 0.9895833333333334,
+      "valid": 96
+    },
+    "ridge_export": {
+      "correct": 94,
+      "accuracy": 0.9791666666666666,
+      "valid": 96
+    },
+    "n": 96,
+    "delta": -0.010416666666666666,
+    "interval": [
+      -0.03125,
+      0.0
+    ]
+  }
+}

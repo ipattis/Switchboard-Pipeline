@@ -1,0 +1,10 @@
+.DS_Store
+__pycache__/
+models/
+release/
+runtime/
+*.tar.gz
+runs/*.npz
+runs/*.png
+runs/*.log
+.ruff_cache/

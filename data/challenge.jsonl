@@ -1,0 +1,96 @@
+{"id": "custom-Schedule-en-US", "locale": "en-US", "text": "Block out next Friday for our radio interview.", "gold": "Schedule"}
+{"id": "custom-Schedule-es-ES", "locale": "es-ES", "text": "Apunta la cena del domingo en mi agenda.", "gold": "Schedule"}
+{"id": "custom-Schedule-fr-FR", "locale": "fr-FR", "text": "Rappelle-moi de sortir le gâteau à dix-huit heures.", "gold": "Schedule"}
+{"id": "custom-Schedule-de-DE", "locale": "de-DE", "text": "Bitte den Zahnarzttermin für Freitag eintragen.", "gold": "Schedule"}
+{"id": "custom-Schedule-ja-JP", "locale": "ja-JP", "text": "明日の会議を予定表に入れて。", "gold": "Schedule"}
+{"id": "custom-Schedule-ar-SA", "locale": "ar-SA", "text": "ذكّرني بإرسال الرسالة غدًا.", "gold": "Schedule"}
+{"id": "custom-Agenda-en-US", "locale": "en-US", "text": "Am I free after the train arrives on Monday?", "gold": "Agenda"}
+{"id": "custom-Agenda-es-ES", "locale": "es-ES", "text": "¿A qué hora he quedado con Ana mañana?", "gold": "Agenda"}
+{"id": "custom-Agenda-fr-FR", "locale": "fr-FR", "text": "Est-ce que ma visite chez le dentiste figure dans mon planning ?", "gold": "Agenda"}
+{"id": "custom-Agenda-de-DE", "locale": "de-DE", "text": "Habe ich am Donnerstag noch Termine?", "gold": "Agenda"}
+{"id": "custom-Agenda-ja-JP", "locale": "ja-JP", "text": "今日の予定に面接は入っていますか。", "gold": "Agenda"}
+{"id": "custom-Agenda-ar-SA", "locale": "ar-SA", "text": "ما هي مواعيدي بعد الغداء؟", "gold": "Agenda"}
+{"id": "custom-Cancel-en-US", "locale": "en-US", "text": "Take the radio interview off my calendar.", "gold": "Cancel"}
+{"id": "custom-Cancel-es-ES", "locale": "es-ES", "text": "Quita el recordatorio de llamar al taxi.", "gold": "Cancel"}
+{"id": "custom-Cancel-fr-FR", "locale": "fr-FR", "text": "Supprime le rendez-vous avec Alice de mon agenda.", "gold": "Cancel"}
+{"id": "custom-Cancel-de-DE", "locale": "de-DE", "text": "Streich bitte den Kochkurs aus meinem Kalender.", "gold": "Cancel"}
+{"id": "custom-Cancel-ja-JP", "locale": "ja-JP", "text": "金曜の打ち合わせをカレンダーから消して。", "gold": "Cancel"}
+{"id": "custom-Cancel-ar-SA", "locale": "ar-SA", "text": "احذف موعد طبيب الأسنان من تقويمي.", "gold": "Cancel"}
+{"id": "custom-Alarm-en-US", "locale": "en-US", "text": "Wake me an hour before noon, just this once.", "gold": "Alarm"}
+{"id": "custom-Alarm-es-ES", "locale": "es-ES", "text": "Quiero que suene el despertador a las siete menos cuarto.", "gold": "Alarm"}
+{"id": "custom-Alarm-fr-FR", "locale": "fr-FR", "text": "Réveille-moi dans vingt minutes pour le train.", "gold": "Alarm"}
+{"id": "custom-Alarm-de-DE", "locale": "de-DE", "text": "Stell meinen Wecker morgen auf halb fünf.", "gold": "Alarm"}
+{"id": "custom-Alarm-ja-JP", "locale": "ja-JP", "text": "明日は五時半に起こしてください。", "gold": "Alarm"}
+{"id": "custom-Alarm-ar-SA", "locale": "ar-SA", "text": "أيقظني قبل شروق الشمس.", "gold": "Alarm"}
+{"id": "custom-Clock-en-US", "locale": "en-US", "text": "Which day of the week will the 15th fall on?", "gold": "Clock"}
+{"id": "custom-Clock-es-ES", "locale": "es-ES", "text": "¿Ya es medianoche en Bogotá?", "gold": "Clock"}
+{"id": "custom-Clock-fr-FR", "locale": "fr-FR", "text": "Quelle heure est-il maintenant à Tunis ?", "gold": "Clock"}
+{"id": "custom-Clock-de-DE", "locale": "de-DE", "text": "Welches Datum haben wir übermorgen?", "gold": "Clock"}
+{"id": "custom-Clock-ja-JP", "locale": "ja-JP", "text": "大阪では今何時ですか。", "gold": "Clock"}
+{"id": "custom-Clock-ar-SA", "locale": "ar-SA", "text": "كم الساعة الآن في عمّان؟", "gold": "Clock"}
+{"id": "custom-Mail-en-US", "locale": "en-US", "text": "Did the airline send my receipt by email?", "gold": "Mail"}
+{"id": "custom-Mail-es-ES", "locale": "es-ES", "text": "Búscame el correo donde está la receta de mamá.", "gold": "Mail"}
+{"id": "custom-Mail-fr-FR", "locale": "fr-FR", "text": "Lis le dernier courriel de mon chauffeur.", "gold": "Mail"}
+{"id": "custom-Mail-de-DE", "locale": "de-DE", "text": "Zeig mir die ungelesenen E-Mails von Nora.", "gold": "Mail"}
+{"id": "custom-Mail-ja-JP", "locale": "ja-JP", "text": "昨日届いたメールを読んで。", "gold": "Mail"}
+{"id": "custom-Mail-ar-SA", "locale": "ar-SA", "text": "هل وصلتني رسالة إلكترونية من سلمى؟", "gold": "Mail"}
+{"id": "custom-Send-en-US", "locale": "en-US", "text": "Forward the email with my rail pass to Jo.", "gold": "Send"}
+{"id": "custom-Send-es-ES", "locale": "es-ES", "text": "Mándale a Leo por correo la lista de canciones.", "gold": "Send"}
+{"id": "custom-Send-fr-FR", "locale": "fr-FR", "text": "Réponds au courriel de Luc pour confirmer ma présence.", "gold": "Send"}
+{"id": "custom-Send-de-DE", "locale": "de-DE", "text": "Schreib Marie eine Mail mit der Wettervorhersage.", "gold": "Send"}
+{"id": "custom-Send-ja-JP", "locale": "ja-JP", "text": "田中さんにお礼のメールを送って。", "gold": "Send"}
+{"id": "custom-Send-ar-SA", "locale": "ar-SA", "text": "أرسل وصفة الكعكة إلى أمي بالبريد الإلكتروني.", "gold": "Send"}
+{"id": "custom-Music-en-US", "locale": "en-US", "text": "Put on something by the band Radiohead.", "gold": "Music"}
+{"id": "custom-Music-es-ES", "locale": "es-ES", "text": "Pon mi lista de canciones para cocinar.", "gold": "Music"}
+{"id": "custom-Music-fr-FR", "locale": "fr-FR", "text": "Joue le dernier album de Stromae.", "gold": "Music"}
+{"id": "custom-Music-de-DE", "locale": "de-DE", "text": "Spiel ein Lied von den Beatles.", "gold": "Music"}
+{"id": "custom-Music-ja-JP", "locale": "ja-JP", "text": "静かなピアノ曲を流して。", "gold": "Music"}
+{"id": "custom-Music-ar-SA", "locale": "ar-SA", "text": "شغّل أغنية لأم كلثوم.", "gold": "Music"}
+{"id": "custom-Radio-en-US", "locale": "en-US", "text": "Tune in to the local jazz station on FM.", "gold": "Radio"}
+{"id": "custom-Radio-es-ES", "locale": "es-ES", "text": "Sintoniza la emisora de deportes.", "gold": "Radio"}
+{"id": "custom-Radio-fr-FR", "locale": "fr-FR", "text": "Mets France Inter en direct.", "gold": "Radio"}
+{"id": "custom-Radio-de-DE", "locale": "de-DE", "text": "Schalte bitte den Sender Bayern 3 ein.", "gold": "Radio"}
+{"id": "custom-Radio-ja-JP", "locale": "ja-JP", "text": "地元のラジオ局に合わせて。", "gold": "Radio"}
+{"id": "custom-Radio-ar-SA", "locale": "ar-SA", "text": "شغّل إذاعة القاهرة الآن.", "gold": "Radio"}
+{"id": "custom-News-en-US", "locale": "en-US", "text": "Any new headlines about the rail strike?", "gold": "News"}
+{"id": "custom-News-es-ES", "locale": "es-ES", "text": "Dime los titulares económicos de hoy.", "gold": "News"}
+{"id": "custom-News-fr-FR", "locale": "fr-FR", "text": "Quelles sont les dernières nouvelles du Japon ?", "gold": "News"}
+{"id": "custom-News-de-DE", "locale": "de-DE", "text": "Was berichten die Nachrichten über die Wahl?", "gold": "News"}
+{"id": "custom-News-ja-JP", "locale": "ja-JP", "text": "今朝の国際ニュースを教えて。", "gold": "News"}
+{"id": "custom-News-ar-SA", "locale": "ar-SA", "text": "ما آخر أخبار الدوري الإسباني؟", "gold": "News"}
+{"id": "custom-Events-en-US", "locale": "en-US", "text": "Are there any free concerts around here this weekend?", "gold": "Events"}
+{"id": "custom-Events-es-ES", "locale": "es-ES", "text": "¿Qué exposiciones puedo visitar hoy en Madrid?", "gold": "Events"}
+{"id": "custom-Events-fr-FR", "locale": "fr-FR", "text": "Que peut-on faire en ville samedi soir ?", "gold": "Events"}
+{"id": "custom-Events-de-DE", "locale": "de-DE", "text": "Welche Stadtfeste finden im Juli hier statt?", "gold": "Events"}
+{"id": "custom-Events-ja-JP", "locale": "ja-JP", "text": "週末に近くでお祭りはありますか。", "gold": "Events"}
+{"id": "custom-Events-ar-SA", "locale": "ar-SA", "text": "هل هناك حفلات موسيقية قريبة الليلة؟", "gold": "Events"}
+{"id": "custom-Weather-en-US", "locale": "en-US", "text": "Will I need a raincoat on my walk to the station?", "gold": "Weather"}
+{"id": "custom-Weather-es-ES", "locale": "es-ES", "text": "¿Va a helar en Toledo esta noche?", "gold": "Weather"}
+{"id": "custom-Weather-fr-FR", "locale": "fr-FR", "text": "Est-ce qu’il neigera sur Lyon lundi ?", "gold": "Weather"}
+{"id": "custom-Weather-de-DE", "locale": "de-DE", "text": "Wird es in Bonn heute noch sonnig?", "gold": "Weather"}
+{"id": "custom-Weather-ja-JP", "locale": "ja-JP", "text": "明日の朝は傘が必要ですか。", "gold": "Weather"}
+{"id": "custom-Weather-ar-SA", "locale": "ar-SA", "text": "ما توقعات الطقس في فاس يوم الجمعة؟", "gold": "Weather"}
+{"id": "custom-Recipe-en-US", "locale": "en-US", "text": "How can I make a custard without eggs?", "gold": "Recipe"}
+{"id": "custom-Recipe-es-ES", "locale": "es-ES", "text": "Explícame cómo preparar arroz con leche.", "gold": "Recipe"}
+{"id": "custom-Recipe-fr-FR", "locale": "fr-FR", "text": "Quels ingrédients faut-il pour une quiche ?", "gold": "Recipe"}
+{"id": "custom-Recipe-de-DE", "locale": "de-DE", "text": "Wie backe ich einen Apfelkuchen ohne Butter?", "gold": "Recipe"}
+{"id": "custom-Recipe-ja-JP", "locale": "ja-JP", "text": "おいしい味噌汁の作り方を教えて。", "gold": "Recipe"}
+{"id": "custom-Recipe-ar-SA", "locale": "ar-SA", "text": "كيف أحضّر شوربة العدس؟", "gold": "Recipe"}
+{"id": "custom-Route-en-US", "locale": "en-US", "text": "When is the last train back from Cambridge?", "gold": "Route"}
+{"id": "custom-Route-es-ES", "locale": "es-ES", "text": "¿Cómo llego andando al teatro desde aquí?", "gold": "Route"}
+{"id": "custom-Route-fr-FR", "locale": "fr-FR", "text": "À quelle heure passe le prochain bus pour la gare ?", "gold": "Route"}
+{"id": "custom-Route-de-DE", "locale": "de-DE", "text": "Wie weit ist es von hier zum Bahnhof?", "gold": "Route"}
+{"id": "custom-Route-ja-JP", "locale": "ja-JP", "text": "空港行きの始発は何時ですか。", "gold": "Route"}
+{"id": "custom-Route-ar-SA", "locale": "ar-SA", "text": "كيف أصل إلى المتحف بالمترو؟", "gold": "Route"}
+{"id": "custom-Ticket-en-US", "locale": "en-US", "text": "Reserve two seats on the night train to Edinburgh.", "gold": "Ticket"}
+{"id": "custom-Ticket-es-ES", "locale": "es-ES", "text": "Quiero comprar un billete de ida para Sevilla.", "gold": "Ticket"}
+{"id": "custom-Ticket-fr-FR", "locale": "fr-FR", "text": "Quel est le prix du billet de train pour Nice ?", "gold": "Ticket"}
+{"id": "custom-Ticket-de-DE", "locale": "de-DE", "text": "Buche eine Fahrkarte nach Wien für morgen.", "gold": "Ticket"}
+{"id": "custom-Ticket-ja-JP", "locale": "ja-JP", "text": "京都までの新幹線の切符を二枚買って。", "gold": "Ticket"}
+{"id": "custom-Ticket-ar-SA", "locale": "ar-SA", "text": "احجز لي تذكرة قطار إلى أسوان.", "gold": "Ticket"}
+{"id": "custom-Taxi-en-US", "locale": "en-US", "text": "Get a cab to pick me up at the concert hall.", "gold": "Taxi"}
+{"id": "custom-Taxi-es-ES", "locale": "es-ES", "text": "Pídeme un taxi al aeropuerto para las seis.", "gold": "Taxi"}
+{"id": "custom-Taxi-fr-FR", "locale": "fr-FR", "text": "Envoie-moi un chauffeur à la gare.", "gold": "Taxi"}
+{"id": "custom-Taxi-de-DE", "locale": "de-DE", "text": "Bestell mir ein Taxi vor das Hotel.", "gold": "Taxi"}
+{"id": "custom-Taxi-ja-JP", "locale": "ja-JP", "text": "今すぐここにタクシーを呼んで。", "gold": "Taxi"}
+{"id": "custom-Taxi-ar-SA", "locale": "ar-SA", "text": "أريد سيارة أجرة إلى محطة القطار.", "gold": "Taxi"}

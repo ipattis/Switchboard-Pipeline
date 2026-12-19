@@ -1,0 +1,114 @@
+[
+  {
+    "text": "¿Qué tengo en mi calendario mañana?",
+    "model": "Inkling-2-Mini-Switchboard-Ridge",
+    "label": "Agenda",
+    "raw": "Agenda",
+    "ms": 330,
+    "tokens": 81
+  },
+  {
+    "text": "Add a meeting for tomorrow",
+    "model": "Inkling-2-Mini-Switchboard-Ridge",
+    "label": "Schedule",
+    "raw": "Schedule",
+    "ms": 407,
+    "tokens": 77
+  },
+  {
+    "text": "email karen about the budget meeting",
+    "model": "Inkling-2-Mini-Switchboard-Ridge",
+    "label": "Send",
+    "raw": "Send",
+    "ms": 408,
+    "tokens": 79
+  },
+  {
+    "text": "明日の朝六時に起こして。",
+    "model": "Inkling-2-Mini-Switchboard-Ridge",
+    "label": "Alarm",
+    "raw": "Alarm",
+    "ms": 394,
+    "tokens": 83
+  },
+  {
+    "text": "هل ستمطر في القاهرة غدًا؟",
+    "model": "Inkling-2-Mini-Switchboard-Ridge",
+    "label": "Weather",
+    "raw": "Weather",
+    "ms": 418,
+    "tokens": 83
+  },
+  {
+    "text": "Find me a ticket to Leeds for Friday.",
+    "model": "Inkling-2-Mini-Switchboard-Ridge",
+    "label": "Ticket",
+    "raw": "Ticket",
+    "ms": 364,
+    "tokens": 83
+  },
+  {
+    "text": "김치찌개 만드는 방법 알려 줘.",
+    "model": "Inkling-2-Mini-Switchboard-Ridge",
+    "label": "Recipe",
+    "raw": "Recipe",
+    "ms": 651,
+    "tokens": 87
+  },
+  {
+    "text": "Lis mes derniers e-mails.",
+    "model": "Inkling-2-Mini-Switchboard-Ridge",
+    "label": "Mail",
+    "raw": "Mail",
+    "ms": 488,
+    "tokens": 80
+  },
+  {
+    "text": "Ni saa ngapi Nairobi?",
+    "model": "Inkling-2-Mini-Switchboard-Ridge",
+    "label": "Clock",
+    "raw": "Clock",
+    "ms": 402,
+    "tokens": 79
+  },
+  {
+    "text": "मेरे लिए टैक्सी बुलाओ।",
+    "model": "Inkling-2-Mini-Switchboard-Ridge",
+    "label": "Taxi",
+    "raw": "Taxi",
+    "ms": 398,
+    "tokens": 81
+  },
+  {
+    "text": "Lösch den Termin am Montag.",
+    "model": "Inkling-2-Mini-Switchboard-Ridge",
+    "label": "Cancel",
+    "raw": "Cancel",
+    "ms": 400,
+    "tokens": 79
+  },
+  {
+    "text": "Toca jazz para mim.",
+    "model": "Inkling-2-Mini-Switchboard-Ridge",
+    "label": "Music",
+    "raw": "Music",
+    "ms": 403,
+    "tokens": 79
+  },
+  {
+    "text": "Bu hafta sonu şehirde hangi etkinlikler var?",
+    "model": "Inkling-2-Mini-Switchboard-Ridge",
+    "label": "Events",
+    "raw": "Events",
+    "ms": 390,
+    "tokens": 84
+  },
+  {
+    "text": "播放本地广播电台。",
+    "model": "Inkling-2-Mini-Switchboard-Ridge",
+    "label": "Radio",
+    "raw": "Radio",
+    "ms": 363,
+    "tokens": 82
+  }
+]

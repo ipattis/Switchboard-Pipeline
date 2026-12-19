@@ -1,0 +1,70 @@
+{
+  "selected": "lora",
+  "winners": {
+    "ridge": {
+      "method": "ridge",
+      "params": {
+        "lam": 1.0,
+        "margin": 30,
+        "blend": 1.0,
+        "boost": 12
+      },
+      "accuracy": 0.88671875,
+      "menu": 0.88671875,
+      "valid": 1.0,
+      "nll": 0.48025545477867126,
+      "norm": 2.562941312789917,
+      "anchor_max": 1.3817858416587114e-05
+    },
+    "bias": {
+      "method": "bias",
+      "params": {
+        "step": 400,
+        "boost": 12
+      },
+      "accuracy": 0.83203125,
+      "menu": 0.83203125,
+      "valid": 1.0,
+      "nll": 0.6520145535469055,
+      "norm": 0.861184298992157,
+      "anchor_max": 7.575195922981948e-06
+    },
+    "lora": {
+      "method": "lora",
+      "params": {
+        "rank": 8,
+        "temp": 2.0,
+        "epoch": 160,
+        "mix": 1.5,
+        "boost": 12
+      },
+      "accuracy": 0.88671875,
+      "menu": 0.88671875,
+      "valid": 1.0,
+      "nll": 0.41955628991127014,
+      "norm": 5.682435035705566,
+      "anchor_max": 2.3935630451887846e-05
+    }
+  },
+  "quantized_dev": {
+    "ridge": {
+      "accuracy": 0.8880208333333334,
+      "menu": 0.8880208333333334,
+      "valid": 1.0,
+      "nll": 0.4796929359436035
+    },
+    "bias": {
+      "accuracy": 0.83203125,
+      "menu": 0.83203125,
+      "valid": 1.0,
+      "nll": 0.6518275141716003
+    },
+    "lora": {
+      "accuracy": 0.8893229166666666,
+      "menu": 0.8893229166666666,
+      "valid": 1.0,
+      "nll": 0.4183182716369629
+    }
+  },
+  "shard_sha256": "4e9792623ef6c382f22b1c6d49b001db02696505fdafbd46240aa31f24a65bb2"
+}

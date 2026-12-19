@@ -1,0 +1,768 @@
+{"id": "12741", "locale": "de-DE", "text": "welche straße muss ich nehmen um zur innenstadt zu gelangen", "gold": "Route"}
+{"id": "12575", "locale": "ja-JP", "text": "大阪に行って列車の切符を予約する必要があります", "gold": "Ticket"}
+{"id": "3285", "locale": "ar-SA", "text": "سوف تمطر بكرة في الدمام", "gold": "Weather"}
+{"id": "7052", "locale": "en-US", "text": "do i have anything going on this saturday between two and four p. m.", "gold": "Agenda"}
+{"id": "9299", "locale": "zh-CN", "text": "你能打开叱咤九零三电台频道吗", "gold": "Radio"}
+{"id": "12125", "locale": "en-US", "text": "hey olly i want to get trains to manchester on wednesday", "gold": "Ticket"}
+{"id": "7675", "locale": "fr-FR", "text": "rappelez-moi la prochaine réunion à quatre heures du matin aujourd'hui", "gold": "Schedule"}
+{"id": "4603", "locale": "ar-SA", "text": "هل السماء ملبدة بالغيوم", "gold": "Weather"}
+{"id": "12325", "locale": "ja-JP", "text": "車両と料金は何", "gold": "Ticket"}
+{"id": "7753", "locale": "ar-SA", "text": "الاثنين", "gold": "Agenda"}
+{"id": "7374", "locale": "de-DE", "text": "welche treffen sind im märz verfügbar", "gold": "Agenda"}
+{"id": "1271", "locale": "fr-FR", "text": "ce qui se passe dans le monde aujourd'hui", "gold": "News"}
+{"id": "8192", "locale": "es-ES", "text": "que esta pasando en ese evento", "gold": "Events"}
+{"id": "12380", "locale": "en-US", "text": "repurchase last train ticket to phillyx", "gold": "Ticket"}
+{"id": "1839", "locale": "de-DE", "text": "geh zu youtube und spiel mir die besten hochzeitssongs kollektion", "gold": "Music"}
+{"id": "1771", "locale": "zh-CN", "text": "播放周杰伦", "gold": "Music"}
+{"id": "9432", "locale": "es-ES", "text": "cuantos de mis podcasts de deportes tienen episodios nuevos que no haya escuchado", "gold": "Radio"}
+{"id": "5004", "locale": "es-ES", "text": "que hora es en la zona horaria este", "gold": "Clock"}
+{"id": "2103", "locale": "fr-FR", "text": "jouer ma playlist utilisée dernièrement", "gold": "Music"}
+{"id": "12478", "locale": "ar-SA", "text": "أوبر الليلة عشرة مساء", "gold": "Taxi"}
+{"id": "9512", "locale": "ar-SA", "text": "شغل الراديو على محطة سته وتسعين بانوراما fm من تطبيق طرب", "gold": "Radio"}
+{"id": "3166", "locale": "hi-IN", "text": "उस गाने को आगे चलाओ", "gold": "Music"}
+{"id": "12527", "locale": "hi-IN", "text": "मुझे स्थानीय किराए की गाड़ी की सेवा के लिए नंबर प्राप्त करें", "gold": "Taxi"}
+{"id": "12919", "locale": "fr-FR", "text": "ouvrez l'application uber et procurez-moi une voiture s'il vous plaît", "gold": "Taxi"}
+{"id": "12923", "locale": "ja-JP", "text": "あのう一番すぐの電車は何時になるのかしらね", "gold": "Route"}
+{"id": "7969", "locale": "en-US", "text": "who and why is on at the theater tonight", "gold": "Events"}
+{"id": "5290", "locale": "ja-JP", "text": "外の天気はどんな感じですか", "gold": "Weather"}
+{"id": "2154", "locale": "ar-SA", "text": "هل يمكن أن تخبرني ما الوقت الآن", "gold": "Clock"}
+{"id": "16330", "locale": "de-DE", "text": "antworte mit danke", "gold": "Send"}
+{"id": "12854", "locale": "es-ES", "text": "abre la app de renfe y ve a comprar billete", "gold": "Ticket"}
+{"id": "2720", "locale": "es-ES", "text": "poner alarma a las cinco y media", "gold": "Alarm"}
+{"id": "3652", "locale": "zh-CN", "text": "广州现在几点", "gold": "Clock"}
+{"id": "7312", "locale": "ar-SA", "text": "ذكرني بمقابلة جواد على الغداء بكرة", "gold": "Schedule"}
+{"id": "16448", "locale": "en-US", "text": "open my email account and check for new email", "gold": "Mail"}
+{"id": "11596", "locale": "ja-JP", "text": "渋谷市の近くでドッグショーが行われているか", "gold": "Events"}
+{"id": "2835", "locale": "zh-CN", "text": "告诉我今天的日期", "gold": "Clock"}
+{"id": "2157", "locale": "hi-IN", "text": "सोमवार का मौसम", "gold": "Weather"}
+{"id": "5376", "locale": "de-DE", "text": "bitte zeige mir wetter am siebenundzwanzigsten märz zweitausendsiebzehn", "gold": "Weather"}
+{"id": "1934", "locale": "ar-SA", "text": "ما هي مجموعة التاريخ والوقت الحالية", "gold": "Clock"}
+{"id": "16421", "locale": "fr-FR", "text": "combien de emails non lus ai je", "gold": "Mail"}
+{"id": "9013", "locale": "de-DE", "text": "erinnere mich am fünfter april gibt es ein treffen mit dem chef", "gold": "Schedule"}
+{"id": "9633", "locale": "ja-JP", "text": "安住紳一郎の番組をつけて", "gold": "Radio"}
+{"id": "2665", "locale": "ar-SA", "text": "وش تسوي بلدية مدينة الرياض في موضوع التشرد", "gold": "News"}
+{"id": "11928", "locale": "ar-SA", "text": "وش قاعد يصير في الطايف", "gold": "Events"}
+{"id": "9428", "locale": "es-ES", "text": "pon el partido de fútbol en la radio", "gold": "Radio"}
+{"id": "16479", "locale": "ar-SA", "text": "رد على ايميل جمال", "gold": "Send"}
+{"id": "16241", "locale": "zh-CN", "text": "给老板发电子邮件开会进行业绩审查", "gold": "Send"}
+{"id": "12464", "locale": "ja-JP", "text": "明日の朝八時にタクシーを呼んでほしい", "gold": "Taxi"}
+{"id": "6571", "locale": "ja-JP", "text": "横浜で何が起こっているのか", "gold": "Events"}
+{"id": "11730", "locale": "ar-SA", "text": "ايش الأشياء اللي لازم أسويها لمن أزور حديقة الرياض", "gold": "Events"}
+{"id": "8152", "locale": "ar-SA", "text": "عطني معلومات عن حفلة يوم الثلوث في الليل", "gold": "Agenda"}
+{"id": "8493", "locale": "de-DE", "text": "was ist meine zeitplan für heute", "gold": "Agenda"}
+{"id": "12828", "locale": "fr-FR", "text": "affiche tout train et heure de mouscron", "gold": "Route"}
+{"id": "4551", "locale": "zh-CN", "text": "更新四月这个长颈鹿的信息", "gold": "News"}
+{"id": "12554", "locale": "ja-JP", "text": "タクシーをよぶ必要がある", "gold": "Taxi"}
+{"id": "12892", "locale": "ar-SA", "text": "مكة بعد بكرة", "gold": "Route"}
+{"id": "16699", "locale": "fr-FR", "text": "ouvre l' e-mail de ma sœur d' hier clique sur répondre et active l'activation vocale pour ma réponse", "gold": "Send"}
+{"id": "616", "locale": "hi-IN", "text": "मेरी प्लेलिस्ट से ओली प्ले गाने", "gold": "Music"}
+{"id": "10169", "locale": "en-US", "text": "recipes", "gold": "Recipe"}
+{"id": "15993", "locale": "es-ES", "text": "enviar a ashmit sus últimos temas tecnológicos disponibles", "gold": "Send"}
+{"id": "12504", "locale": "es-ES", "text": "a qué hora sale el tren de filadelfia", "gold": "Route"}
+{"id": "5567", "locale": "ar-SA", "text": "حط منبه على الساعة خمسة المسا يوم خمسة وعشرين مايو", "gold": "Alarm"}
+{"id": "8253", "locale": "fr-FR", "text": "définir un rappel je dois me réveiller à cinq heures du matin tous les matins", "gold": "Alarm"}
+{"id": "7871", "locale": "de-DE", "text": "wer wird an der besprechung diesen freitag teilnehmen", "gold": "Agenda"}
+{"id": "9492", "locale": "hi-IN", "text": "वर्तमान प्लेलिस्ट को चालू करें", "gold": "Music"}
+{"id": "229", "locale": "hi-IN", "text": "पणजी में समय क्या हुआ है", "gold": "Clock"}
+{"id": "12748", "locale": "ja-JP", "text": "電車の切符を買う必要があります", "gold": "Ticket"}
+{"id": "2058", "locale": "de-DE", "text": "ist es heute wolkig", "gold": "Weather"}
+{"id": "12303", "locale": "en-US", "text": "train time from brooklyn to queens", "gold": "Route"}
+{"id": "6164", "locale": "ja-JP", "text": "今日は重ね着をすべき時間帯がありますか", "gold": "Weather"}
+{"id": "3720", "locale": "fr-FR", "text": "quelle heure est-il maintenant à bordeaux", "gold": "Clock"}
+{"id": "7977", "locale": "fr-FR", "text": "y a-t-il quelque rappels pour aujourd'hui", "gold": "Agenda"}
+{"id": "7381", "locale": "en-US", "text": "please check third event of twenty second of march twenty seventeen", "gold": "Agenda"}
+{"id": "12575", "locale": "ar-SA", "text": "جدة قطار تذكرة", "gold": "Ticket"}
+{"id": "6898", "locale": "fr-FR", "text": "pouvez-vous supprimer tous les événements de mon calendrier", "gold": "Cancel"}
+{"id": "6734", "locale": "es-ES", "text": "borrar mi día de reuniones", "gold": "Cancel"}
+{"id": "12464", "locale": "fr-FR", "text": "besoin d'un taxi demain à huit heures du matin", "gold": "Taxi"}
+{"id": "9375", "locale": "fr-FR", "text": "jouer la nrj", "gold": "Radio"}
+{"id": "12119", "locale": "de-DE", "text": "bitte suche nach veranstaltungen an meinem standort", "gold": "Events"}
+{"id": "12325", "locale": "hi-IN", "text": "किराया और डिब्बा", "gold": "Ticket"}
+{"id": "8446", "locale": "hi-IN", "text": "olly मुझे याद दिलाना कि मुझे आज से एक सप्ताह में पांच बजे पुस्तकालय में रहना होगा", "gold": "Schedule"}
+{"id": "711", "locale": "en-US", "text": "read the headlines from new york times", "gold": "News"}
+{"id": "1272", "locale": "ja-JP", "text": "十二月五日は何曜日", "gold": "Clock"}
+{"id": "9442", "locale": "ar-SA", "text": "pandora top hits mix", "gold": "Radio"}
+{"id": "9211", "locale": "ja-JP", "text": "ラジオを展示する", "gold": "Radio"}
+{"id": "12840", "locale": "fr-FR", "text": "quel est le moyen le plus rapide pour mouscron", "gold": "Route"}
+{"id": "3997", "locale": "zh-CN", "text": "alexa 我所在地区有什么新闻", "gold": "News"}
+{"id": "15897", "locale": "fr-FR", "text": "envoie bonne année à john at gmail dot com", "gold": "Send"}
+{"id": "536", "locale": "zh-CN", "text": "定个下午三点的闹钟", "gold": "Alarm"}
+{"id": "16825", "locale": "es-ES", "text": "chequea todos los correos de tom brady", "gold": "Mail"}
+{"id": "12654", "locale": "hi-IN", "text": "कृपया मुंबई के लिए एक रेलगाड़ी का टिकट खरीदें", "gold": "Ticket"}
+{"id": "12451", "locale": "fr-FR", "text": "commande moi un taxi", "gold": "Taxi"}
+{"id": "16289", "locale": "ja-JP", "text": "クリニックは検査について何と言っていたのかな", "gold": "Mail"}
+{"id": "12322", "locale": "en-US", "text": "reserve a taxi", "gold": "Taxi"}
+{"id": "5793", "locale": "fr-FR", "text": "crée une alarme appelée taxi pour ce début de soirée à cinq heures", "gold": "Alarm"}
+{"id": "12451", "locale": "ja-JP", "text": "乗車する", "gold": "Taxi"}
+{"id": "12408", "locale": "en-US", "text": "directions to nearest apple store", "gold": "Route"}
+{"id": "2790", "locale": "ar-SA", "text": "هل فاز فريق يانكيز ليلة أمس", "gold": "News"}
+{"id": "16570", "locale": "en-US", "text": "send an email to all my company workers", "gold": "Send"}
+{"id": "16478", "locale": "fr-FR", "text": "vérifie les e-mails de cindy", "gold": "Mail"}
+{"id": "11732", "locale": "ja-JP", "text": "周りで何が起こっていますか", "gold": "Events"}
+{"id": "12394", "locale": "de-DE", "text": "kauf mir heute zug fahrkarte in die stadt gera", "gold": "Ticket"}
+{"id": "3602", "locale": "fr-FR", "text": "quelles sont les dernières nouvelles à propos des élections aux etats-unis", "gold": "News"}
+{"id": "2886", "locale": "hi-IN", "text": "कृपया सुबह की खबर में बंगाल बाघ पर लेख को ऊपर खींचे", "gold": "News"}
+{"id": "11980", "locale": "hi-IN", "text": "मुझे इंदौर में होने वाली सभी प्रतिस्पर्धाएं दिखाओ", "gold": "Events"}
+{"id": "5655", "locale": "ja-JP", "text": "今日の現在の日付を教えてください", "gold": "Clock"}
+{"id": "15778", "locale": "fr-FR", "text": "envoie un e-mail à emilie disant que je serai en retard s'il te plaît ne m' attend pas pour le dîner", "gold": "Send"}
+{"id": "16615", "locale": "hi-IN", "text": "कृपया मुझे बताएं कि क्या जुलाई ने मुझे कोई ईमेल भेजा है", "gold": "Mail"}
+{"id": "4131", "locale": "hi-IN", "text": "मुंबई भारत में आज का तापमान क्या होगा", "gold": "Weather"}
+{"id": "12828", "locale": "ja-JP", "text": "東京に行くすべての電車と時刻を教えて", "gold": "Route"}
+{"id": "9589", "locale": "ar-SA", "text": "ryan seacrest", "gold": "Radio"}
+{"id": "12680", "locale": "ar-SA", "text": "قطار الحسا", "gold": "Ticket"}
+{"id": "3121", "locale": "de-DE", "text": "ist es sonnig wie ist die temperatur", "gold": "Weather"}
+{"id": "5735", "locale": "zh-CN", "text": "请再次为我播放李宇春的歌", "gold": "Music"}
+{"id": "3758", "locale": "es-ES", "text": "después de esta ponme grito rebelde", "gold": "Music"}
+{"id": "9287", "locale": "es-ES", "text": "cambia la radio", "gold": "Radio"}
+{"id": "9660", "locale": "fr-FR", "text": "mets ce programme", "gold": "Radio"}
+{"id": "9208", "locale": "hi-IN", "text": "रेडियो में कुछ चलाओ", "gold": "Radio"}
+{"id": "4693", "locale": "ja-JP", "text": "午前五時にアラームを設定", "gold": "Alarm"}
+{"id": "12352", "locale": "en-US", "text": "book a taxi to the airport for tomorrow morning", "gold": "Taxi"}
+{"id": "718", "locale": "ar-SA", "text": "ممكن أعرف الاخبار من العربية", "gold": "News"}
+{"id": "5267", "locale": "zh-CN", "text": "开始播放最近添加的歌曲列表", "gold": "Music"}
+{"id": "4779", "locale": "ar-SA", "text": "أي يوم في الأسبوع بيكون سبعة وعشرين ستة هاذي السنة", "gold": "Clock"}
+{"id": "16394", "locale": "ja-JP", "text": "最近誰からどんなメールが着ましたか", "gold": "Mail"}
+{"id": "3287", "locale": "fr-FR", "text": "quelle heure est-il à lyon", "gold": "Clock"}
+{"id": "16971", "locale": "hi-IN", "text": "मैं रोहन के ईमेल का जवाब देना चाहता हूं", "gold": "Send"}
+{"id": "16774", "locale": "de-DE", "text": "zeig mir meine emails", "gold": "Mail"}
+{"id": "465", "locale": "zh-CN", "text": "日期是什么", "gold": "Clock"}
+{"id": "11883", "locale": "hi-IN", "text": "कौन से झंडे की सवारी सबसे अच्छी है", "gold": "Events"}
+{"id": "12554", "locale": "es-ES", "text": "necesito llegar a la ubicación llama a un taxi", "gold": "Taxi"}
+{"id": "6912", "locale": "fr-FR", "text": "à qui dois-je m'attendre à être à la réunion aujourd'hui", "gold": "Agenda"}
+{"id": "12267", "locale": "zh-CN", "text": "吉林省邯郸", "gold": "Route"}
+{"id": "7541", "locale": "en-US", "text": "set reminder for tomorrow for this item", "gold": "Schedule"}
+{"id": "16206", "locale": "hi-IN", "text": "इस मैसेज को फैमिली ग्रुप में भेजो जो ए से स्टार्ट होता है", "gold": "Send"}
+{"id": "12899", "locale": "zh-CN", "text": "为我在三月二十日的火车上预订一个座位", "gold": "Ticket"}
+{"id": "7731", "locale": "ar-SA", "text": "حط مناسبة في المسا", "gold": "Schedule"}
+{"id": "8510", "locale": "zh-CN", "text": "布鲁诺马尔斯什么时候来四平", "gold": "Agenda"}
+{"id": "16322", "locale": "ja-JP", "text": "鈴木健に伝えて", "gold": "Send"}
+{"id": "12119", "locale": "hi-IN", "text": "कृपया मेरे स्थान में घटनाएँ खोजें", "gold": "Events"}
+{"id": "8829", "locale": "fr-FR", "text": "l événement du calendrier est il faux", "gold": "Agenda"}
+{"id": "7893", "locale": "fr-FR", "text": "s'il vous plaît donnez-moi une mise à jour sur le élection toutes les trente minutes", "gold": "Schedule"}
+{"id": "1793", "locale": "en-US", "text": "what is the latest news from syria", "gold": "News"}
+{"id": "2392", "locale": "ar-SA", "text": "ابي اسمع نعم انت", "gold": "Music"}
+{"id": "11732", "locale": "ar-SA", "text": "وش قاعد يصير حولي", "gold": "Events"}
+{"id": "8592", "locale": "ja-JP", "text": "明日午後二時にリマインドして", "gold": "Schedule"}
+{"id": "8808", "locale": "hi-IN", "text": "क्या मुझे सोमवार को किसी बैठक की याद दिलाने की ज़रूरत है", "gold": "Schedule"}
+{"id": "11998", "locale": "es-ES", "text": "dime que esta pasando en mi ciudad", "gold": "Events"}
+{"id": "12748", "locale": "fr-FR", "text": "je dois acheter un billet de train", "gold": "Ticket"}
+{"id": "8863", "locale": "hi-IN", "text": "कृपया रविवार के सभी रिमाइंडर हटा दें", "gold": "Cancel"}
+{"id": "173", "locale": "fr-FR", "text": "régler l'alarme demain à six heures du matin", "gold": "Alarm"}
+{"id": "8622", "locale": "fr-FR", "text": "ajoute la date et l'heure suivantes à mon calendrier", "gold": "Schedule"}
+{"id": "12575", "locale": "zh-CN", "text": "我要去里昂订张火车票", "gold": "Ticket"}
+{"id": "12667", "locale": "ar-SA", "text": "قطار", "gold": "Route"}
+{"id": "9051", "locale": "en-US", "text": "make an event reminder for monas wedding on tuesday", "gold": "Schedule"}
+{"id": "16160", "locale": "ar-SA", "text": "افتح الرد", "gold": "Send"}
+{"id": "8873", "locale": "ar-SA", "text": "تذكر العشا يوم الخميس في لابراسيري", "gold": "Schedule"}
+{"id": "6079", "locale": "en-US", "text": "alarm", "gold": "Alarm"}
+{"id": "15909", "locale": "es-ES", "text": "revisa mis correos electrónicos de las últimas dos horas", "gold": "Mail"}
+{"id": "10022", "locale": "de-DE", "text": "verwende google um mir zu zeigen wie man kocht", "gold": "Recipe"}
+{"id": "6873", "locale": "es-ES", "text": "puedes borrar el evento pasado que yo visité", "gold": "Cancel"}
+{"id": "5184", "locale": "zh-CN", "text": "olly 告诉我习近平的消息", "gold": "News"}
+{"id": "11883", "locale": "en-US", "text": "which flags ride is the best", "gold": "Events"}
+{"id": "16885", "locale": "es-ES", "text": "envía un correo a m. garcía preguntándole si luis entregó su último deber asignado", "gold": "Send"}
+{"id": "835", "locale": "es-ES", "text": "cuál es el último cotilleo de marbella", "gold": "News"}
+{"id": "16788", "locale": "hi-IN", "text": "i recently email किया", "gold": "Mail"}
+{"id": "9965", "locale": "fr-FR", "text": "comment puis-je faire cuire des pâtes", "gold": "Recipe"}
+{"id": "10154", "locale": "ja-JP", "text": "スロークッカーでチキンアルフレッドを作るレシピ", "gold": "Recipe"}
+{"id": "16454", "locale": "hi-IN", "text": "मेरे बॉस को यह कहते हुए एक ईमेल भेजें कि मुझे देर हो जाएगी", "gold": "Send"}
+{"id": "2425", "locale": "zh-CN", "text": "告诉我时间", "gold": "Clock"}
+{"id": "311", "locale": "ja-JP", "text": "今年のメモリアルデーは何曜日", "gold": "Clock"}
+{"id": "778", "locale": "fr-FR", "text": "boogie in your butt par eddie murphy", "gold": "Music"}
+{"id": "9249", "locale": "hi-IN", "text": "रेडियो शुरू करो", "gold": "Radio"}
+{"id": "12593", "locale": "es-ES", "text": "olly por favor cómprame un billete de tren a cuenca", "gold": "Ticket"}
+{"id": "2428", "locale": "fr-FR", "text": "laissez-moi savoir l'heure en inde", "gold": "Clock"}
+{"id": "7043", "locale": "zh-CN", "text": "设个俩小时后的闹钟", "gold": "Alarm"}
+{"id": "12206", "locale": "de-DE", "text": "ich brauche bitte ein taxi dass mich zum flughafen fährt", "gold": "Taxi"}
+{"id": "658", "locale": "de-DE", "text": "welche zeit ist es jetzt in sachsen anhalt", "gold": "Clock"}
+{"id": "16423", "locale": "es-ES", "text": "enviar un correo a raul a qué hora es la cena", "gold": "Send"}
+{"id": "10162", "locale": "hi-IN", "text": "भारतीय बिरयानी के लिए एक विधि लाओ", "gold": "Recipe"}
+{"id": "10146", "locale": "ja-JP", "text": "四種のチーズオムレツはどうやって作るの", "gold": "Recipe"}
+{"id": "10020", "locale": "de-DE", "text": "gib mir rezepte", "gold": "Recipe"}
+{"id": "8287", "locale": "hi-IN", "text": "कृपया आज रात जॉन के साथ मेरी बैठक को हटा दें", "gold": "Cancel"}
+{"id": "8253", "locale": "zh-CN", "text": "设个提醒我需要每天早上五点起床", "gold": "Alarm"}
+{"id": "16081", "locale": "ja-JP", "text": "私の上司にメールを送って", "gold": "Send"}
+{"id": "17140", "locale": "fr-FR", "text": "merci de répondre au email que je viens de lire", "gold": "Send"}
+{"id": "3471", "locale": "es-ES", "text": "consigue las noticias actuales sobre el cese del gobierno", "gold": "News"}
+{"id": "1688", "locale": "es-ES", "text": "pronóstico del tiempo de esta semana", "gold": "Weather"}
+{"id": "434", "locale": "en-US", "text": "what day is it today", "gold": "Clock"}
+{"id": "1557", "locale": "fr-FR", "text": "donne les prévisions météorologiques pour cette semaine s'il te plaît", "gold": "Weather"}
+{"id": "6932", "locale": "ja-JP", "text": "明日のイベントのスケジュールは", "gold": "Agenda"}
+{"id": "9383", "locale": "en-US", "text": "play b. b. c. radio one", "gold": "Radio"}
+{"id": "8803", "locale": "ar-SA", "text": "تكفى حط منبه عشان", "gold": "Alarm"}
+{"id": "4850", "locale": "ar-SA", "text": "عاير منبه بعد خمس دقايق من الحين", "gold": "Alarm"}
+{"id": "13624", "locale": "de-DE", "text": "sag mir wie spät es ist", "gold": "Clock"}
+{"id": "12602", "locale": "en-US", "text": "how much for a train ticket", "gold": "Route"}
+{"id": "8606", "locale": "en-US", "text": "i want to meet with sara tomorrow", "gold": "Schedule"}
+{"id": "9067", "locale": "fr-FR", "text": "suis-je occupé ce week-end", "gold": "Agenda"}
+{"id": "16744", "locale": "ar-SA", "text": "لو سمحت أرسل email لماما", "gold": "Send"}
+{"id": "7043", "locale": "de-DE", "text": "stell einen wecker für jetzt in zwei stunden bitte", "gold": "Alarm"}
+{"id": "16750", "locale": "en-US", "text": "look at my email", "gold": "Mail"}
+{"id": "12373", "locale": "ar-SA", "text": "سيارة أجرة", "gold": "Taxi"}
+{"id": "12901", "locale": "hi-IN", "text": "please मुझे गरीब रथ train का समय बताओ", "gold": "Route"}
+{"id": "1227", "locale": "hi-IN", "text": "मुझे इस महीने का आखिरी सोमवार की तारीख चाहिए", "gold": "Clock"}
+{"id": "3613", "locale": "ar-SA", "text": "اليوم هو يوم مشمس", "gold": "Weather"}
+{"id": "10210", "locale": "fr-FR", "text": "pas d'autres commentaires", "gold": "Recipe"}
+{"id": "16795", "locale": "zh-CN", "text": "今天的邮箱收件箱里分别有什么以及哪些邮件主题和发件人", "gold": "Mail"}
+{"id": "7747", "locale": "es-ES", "text": "borrar todos los datos de mi calendario", "gold": "Cancel"}
+{"id": "11617", "locale": "en-US", "text": "what exhibits or shows are scheduled at the metropolitan theater", "gold": "Events"}
+{"id": "8528", "locale": "hi-IN", "text": "कैलेंडर से स्पष्ट घटना और ताज़ा करें", "gold": "Cancel"}
+{"id": "12488", "locale": "hi-IN", "text": "क्या आप मुझे अगले मंगलवार के लिए ग्वालियर के लिए रेल टिकट बुक कर सकते हैं", "gold": "Ticket"}
+{"id": "3402", "locale": "es-ES", "text": "qué tiempo hará la semana que viene", "gold": "Weather"}
+{"id": "8934", "locale": "es-ES", "text": "notificarme todos los eventos de la próxima semana", "gold": "Schedule"}
+{"id": "762", "locale": "hi-IN", "text": "इस सप्ताह मौसम कैसा दिख रहा है", "gold": "Weather"}
+{"id": "3632", "locale": "en-US", "text": "i want to listen to my playlist will you play it now", "gold": "Music"}
+{"id": "1027", "locale": "de-DE", "text": "kann ich das heutige datum erfahren", "gold": "Clock"}
+{"id": "4532", "locale": "ja-JP", "text": "あとどのくらい経てば雨が降ると予想されますか", "gold": "Weather"}
+{"id": "610", "locale": "ja-JP", "text": "明日の午前六時に起きたいのですが", "gold": "Alarm"}
+{"id": "9228", "locale": "ja-JP", "text": "ノイミーといっしょにラジオチャンネルを合わせて", "gold": "Radio"}
+{"id": "10143", "locale": "es-ES", "text": "cuanto tiempo debo enfriar una tarta", "gold": "Recipe"}
+{"id": "1327", "locale": "de-DE", "text": "wie wird heute das wetter", "gold": "Weather"}
+{"id": "7174", "locale": "zh-CN", "text": "取消", "gold": "Cancel"}
+{"id": "8800", "locale": "fr-FR", "text": "ai-je des rappels sur ma liste", "gold": "Agenda"}
+{"id": "7064", "locale": "en-US", "text": "please delete all of my calendar events for the rest of the day", "gold": "Cancel"}
+{"id": "532", "locale": "fr-FR", "text": "s'il te plaît dis-moi des nouvelles au niveau international", "gold": "News"}
+{"id": "12144", "locale": "ar-SA", "text": "ابحر الشمالية نص ساعة اوبر", "gold": "Taxi"}
+{"id": "127", "locale": "es-ES", "text": "qué día es hoy", "gold": "Clock"}
+{"id": "16493", "locale": "hi-IN", "text": "क्या मेरी माँ ने मुझे एक ईमेल भेजा", "gold": "Mail"}
+{"id": "9606", "locale": "es-ES", "text": "reproducir los programas en este pad requeridos", "gold": "Radio"}
+{"id": "15761", "locale": "de-DE", "text": "sag mir ob ich neue emails habe", "gold": "Mail"}
+{"id": "15973", "locale": "ja-JP", "text": "斉藤健太郎から予算に関するメールを受け取ったかどうかを確認する", "gold": "Mail"}
+{"id": "9489", "locale": "ar-SA", "text": "music programs in radio station", "gold": "Radio"}
+{"id": "8425", "locale": "zh-CN", "text": "今天早上六点四十五分有什么消息", "gold": "Agenda"}
+{"id": "7317", "locale": "es-ES", "text": "puedes fijar la ubicación en casa de mi hermana para este evento", "gold": "Schedule"}
+{"id": "9951", "locale": "ja-JP", "text": "料理の仕方を指導して", "gold": "Recipe"}
+{"id": "4302", "locale": "zh-CN", "text": "播放杰斯的最新专辑", "gold": "Music"}
+{"id": "16641", "locale": "zh-CN", "text": "有任何来自老板的新电子邮件吗", "gold": "Mail"}
+{"id": "9281", "locale": "ar-SA", "text": "أريد أن أستمع لقناة الراديو تلك", "gold": "Radio"}
+{"id": "12488", "locale": "fr-FR", "text": "pouvez-vous me réserver un ticket de train pour montréal pour mardi prochain", "gold": "Ticket"}
+{"id": "9310", "locale": "de-DE", "text": "spiele melodien", "gold": "Radio"}
+{"id": "12232", "locale": "es-ES", "text": "busca un taxi para ir a casa", "gold": "Taxi"}
+{"id": "5746", "locale": "ja-JP", "text": "十二日は何曜日", "gold": "Clock"}
+{"id": "12439", "locale": "ja-JP", "text": "名古屋市から東京に行くにはどうすればよいか", "gold": "Route"}
+{"id": "8372", "locale": "de-DE", "text": "leere mein kalender morgen", "gold": "Cancel"}
+{"id": "10135", "locale": "zh-CN", "text": "搜索无麸质菜单", "gold": "Recipe"}
+{"id": "12527", "locale": "zh-CN", "text": "给我本地出租车公司的出租车服务电话号码", "gold": "Taxi"}
+{"id": "7723", "locale": "de-DE", "text": "erzähle mir über das treffen das ich diese woche habe", "gold": "Agenda"}
+{"id": "15930", "locale": "ja-JP", "text": "イーベイから何か新着メールがあったかどうかを私に知らせる", "gold": "Mail"}
+{"id": "1914", "locale": "en-US", "text": "alert me at five hours", "gold": "Alarm"}
+{"id": "16007", "locale": "ja-JP", "text": "真理子が私にメールを送ったら教えて", "gold": "Mail"}
+{"id": "5621", "locale": "zh-CN", "text": "现在的气温", "gold": "Weather"}
+{"id": "16533", "locale": "en-US", "text": "will you help me write an email to chelsea", "gold": "Send"}
+{"id": "15786", "locale": "fr-FR", "text": "il y a t il de nouveaux e-mail d émilie", "gold": "Mail"}
+{"id": "12438", "locale": "hi-IN", "text": "पंजाब से हरियाणा जाने के लिए ट्रेन का समय क्या है", "gold": "Route"}
+{"id": "8282", "locale": "ja-JP", "text": "カレンダーを完全にクリアしてください", "gold": "Cancel"}
+{"id": "12470", "locale": "de-DE", "text": "buch ticket um in der früh abzufahren", "gold": "Ticket"}
+{"id": "16877", "locale": "ar-SA", "text": "فيه أي ايميلات جديدة في صندوق الوارد حقي", "gold": "Mail"}
+{"id": "12149", "locale": "zh-CN", "text": "李强订了一张本周五下午五点去北京的高铁票", "gold": "Ticket"}
+{"id": "9049", "locale": "ja-JP", "text": "アラームを火曜日の午後四時に設定", "gold": "Alarm"}
+{"id": "3443", "locale": "ja-JP", "text": "今月の二十二日は何曜日", "gold": "Clock"}
+{"id": "7830", "locale": "fr-FR", "text": "effacer mon emploi du temps", "gold": "Cancel"}
+{"id": "12363", "locale": "fr-FR", "text": "réserver mon taxi disponible le plus proche", "gold": "Taxi"}
+{"id": "8609", "locale": "zh-CN", "text": "取消我周二和丽莎的会议把它改到周四", "gold": "Schedule"}
+{"id": "9993", "locale": "hi-IN", "text": "बट कलेजी कैसे बनती है", "gold": "Recipe"}
+{"id": "12205", "locale": "ar-SA", "text": "أوبر المنزل خمسطعش دقيقه", "gold": "Taxi"}
+{"id": "1818", "locale": "fr-FR", "text": "dit moi l'heure actuelle", "gold": "Clock"}
+{"id": "534", "locale": "ja-JP", "text": "午前十時に目覚ましを設定", "gold": "Alarm"}
+{"id": "3968", "locale": "ja-JP", "text": "インディーズ", "gold": "Music"}
+{"id": "5741", "locale": "es-ES", "text": "el grabador de voz orevena es una pagina donde puedo grabar canciones", "gold": "Music"}
+{"id": "16829", "locale": "zh-CN", "text": "回复家明", "gold": "Send"}
+{"id": "6990", "locale": "es-ES", "text": "próximos eventos", "gold": "Agenda"}
+{"id": "5236", "locale": "en-US", "text": "play my gym playlist", "gold": "Music"}
+{"id": "16903", "locale": "zh-CN", "text": "给我上一封电子邮件发回复", "gold": "Send"}
+{"id": "16843", "locale": "zh-CN", "text": "检查我的邮件", "gold": "Mail"}
+{"id": "1241", "locale": "en-US", "text": "tell me what time it is", "gold": "Clock"}
+{"id": "5520", "locale": "fr-FR", "text": "quel jour est le vingt-deux mai", "gold": "Clock"}
+{"id": "12185", "locale": "de-DE", "text": "wo ist der bahnhof", "gold": "Route"}
+{"id": "5382", "locale": "en-US", "text": "how is the news in ireland", "gold": "News"}
+{"id": "7066", "locale": "ar-SA", "text": "ماذا لدي حدث على تقويم في المناسبة حقي", "gold": "Agenda"}
+{"id": "8543", "locale": "es-ES", "text": "qué eventos tengo yo por venir", "gold": "Agenda"}
+{"id": "12877", "locale": "en-US", "text": "book a taxi for pickup at my current location in one hour's time", "gold": "Taxi"}
+{"id": "16653", "locale": "en-US", "text": "did i receive any email in the past hour", "gold": "Mail"}
+{"id": "2553", "locale": "hi-IN", "text": "सप्ताह के किस दिन गणतंत्र दिवस का है", "gold": "Clock"}
+{"id": "7969", "locale": "hi-IN", "text": "आज रात थिएटर में कौन और क्यों चल रहा है", "gold": "Events"}
+{"id": "12617", "locale": "ja-JP", "text": "東京行きの電車の切符を購入する方法についての情報を送って", "gold": "Route"}
+{"id": "15863", "locale": "es-ES", "text": "comprobar los correos electrónicos para ver si hay correos no leídos de mamá", "gold": "Mail"}
+{"id": "4495", "locale": "hi-IN", "text": "मुझे दैनिक जागरण का सबसे ताजा ख़बर दो", "gold": "News"}
+{"id": "16769", "locale": "hi-IN", "text": "संपर्क के लिए ईमेल खोजें", "gold": "Mail"}
+{"id": "8072", "locale": "ar-SA", "text": "ابي أعرف اذا عندي موعد يوم الجمعة", "gold": "Agenda"}
+{"id": "4003", "locale": "ar-SA", "text": "وقت انك تشغلي شوية اغاني ل محمد عبده", "gold": "Music"}
+{"id": "1015", "locale": "de-DE", "text": "bitte die schlagzeilen anzeigen", "gold": "News"}
+{"id": "148", "locale": "ja-JP", "text": "olly 、ジャズが聞きたいです", "gold": "Music"}
+{"id": "12891", "locale": "de-DE", "text": "buche mir einen platz im pendler zug von bremen nach hamburg", "gold": "Ticket"}
+{"id": "8463", "locale": "ja-JP", "text": "カレンダーから今日午後一時の予定を消す", "gold": "Cancel"}
+{"id": "16487", "locale": "de-DE", "text": "wie viele emails gibt es heute", "gold": "Mail"}
+{"id": "2701", "locale": "en-US", "text": "ok google play rock music", "gold": "Music"}
+{"id": "8263", "locale": "hi-IN", "text": "olly मुझे आज रात कल की बैठक के बारे में याद दिलाएं", "gold": "Schedule"}
+{"id": "2919", "locale": "ja-JP", "text": "ユーチューブに読売新聞の新しい動画はありますか", "gold": "News"}
+{"id": "7530", "locale": "ja-JP", "text": "私の次の会議を追加してください", "gold": "Schedule"}
+{"id": "11596", "locale": "zh-CN", "text": "北京市附近有狗展吗", "gold": "Events"}
+{"id": "16462", "locale": "en-US", "text": "what new messages do i have", "gold": "Mail"}
+{"id": "15861", "locale": "ja-JP", "text": "お母さんに email を送る件名天気本文そちらの今週の天気はどうですか", "gold": "Send"}
+{"id": "12827", "locale": "hi-IN", "text": "सारे रेल की टाइम बताओ दिल्ली के लिए", "gold": "Route"}
+{"id": "5251", "locale": "es-ES", "text": "es necesario llevar paraguas para salir", "gold": "Weather"}
+{"id": "12174", "locale": "de-DE", "text": "ruf mich an uber für jetzt", "gold": "Taxi"}
+{"id": "12298", "locale": "fr-FR", "text": "prenons un taxi", "gold": "Taxi"}
+{"id": "10157", "locale": "zh-CN", "text": "你能拿出一份兰州拉面的食谱吗", "gold": "Recipe"}
+{"id": "1827", "locale": "en-US", "text": "what's going on in new york", "gold": "News"}
+{"id": "6035", "locale": "ja-JP", "text": "時計を開いて", "gold": "Alarm"}
+{"id": "7223", "locale": "zh-CN", "text": "告诉我我朋友家明的公司的开业日期", "gold": "Agenda"}
+{"id": "10138", "locale": "ar-SA", "text": "ورني كيف تسوي الوصفة", "gold": "Recipe"}
+{"id": "4730", "locale": "ja-JP", "text": "私の音楽を開く", "gold": "Music"}
+{"id": "17137", "locale": "zh-CN", "text": "我收到多少未读讯息", "gold": "Mail"}
+{"id": "10152", "locale": "es-ES", "text": "consigue la receta para hacer pizza", "gold": "Recipe"}
+{"id": "12217", "locale": "fr-FR", "text": "réserve-moi un ticket d'avion", "gold": "Ticket"}
+{"id": "7617", "locale": "hi-IN", "text": "हॉकी का खेल शुक्रवार को कब शुरू होता है", "gold": "Agenda"}
+{"id": "10110", "locale": "ja-JP", "text": "ミートローフの作り方は", "gold": "Recipe"}
+{"id": "16286", "locale": "zh-CN", "text": "给卖船的家伙发邮件告诉他我有钱了", "gold": "Send"}
+{"id": "6831", "locale": "ja-JP", "text": "次の五日間の全てのイベントを消去", "gold": "Cancel"}
+{"id": "16768", "locale": "de-DE", "text": "öffne toms email", "gold": "Send"}
+{"id": "8315", "locale": "hi-IN", "text": "क्या यह सच है कि राम का जन्मदिन एक मार्च को है", "gold": "Agenda"}
+{"id": "9996", "locale": "de-DE", "text": "was ist das sexieste essen", "gold": "Recipe"}
+{"id": "9982", "locale": "en-US", "text": "olly how do i make lobster bisque", "gold": "Recipe"}
+{"id": "7373", "locale": "hi-IN", "text": "शादी कब निर्धारित है", "gold": "Agenda"}
+{"id": "16612", "locale": "es-ES", "text": "envía un correo electrónico a mama diciendo feliz cumpleaños", "gold": "Send"}
+{"id": "4094", "locale": "ar-SA", "text": "تكفى حط منبه على ثمانية الصبح", "gold": "Alarm"}
+{"id": "16298", "locale": "de-DE", "text": "neue emails checken", "gold": "Mail"}
+{"id": "7703", "locale": "de-DE", "text": "hallo setze eine erinnerung für ein treffen morgen früh zehn uhr", "gold": "Schedule"}
+{"id": "12236", "locale": "ja-JP", "text": "私の家を出発で uber を予約して", "gold": "Taxi"}
+{"id": "4318", "locale": "fr-FR", "text": "réveille moi à dix heures", "gold": "Alarm"}
+{"id": "7016", "locale": "en-US", "text": "are there any upcoming events on my calendar", "gold": "Agenda"}
+{"id": "9253", "locale": "ja-JP", "text": "shoutcast どっとこむ", "gold": "Radio"}
+{"id": "3463", "locale": "de-DE", "text": "ich hätte gerne einen wach auf alarm um sieben uhr morgen", "gold": "Alarm"}
+{"id": "16881", "locale": "fr-FR", "text": "courrier de réponse", "gold": "Send"}
+{"id": "4326", "locale": "ar-SA", "text": "شغل زيديني عشقا حق كاظم الساهر", "gold": "Music"}
+{"id": "109", "locale": "es-ES", "text": "ponte reina caníbal", "gold": "Music"}
+{"id": "3200", "locale": "de-DE", "text": "sag mir ob es irgendwelche neuigkeiten zu diesem thema gibt", "gold": "News"}
+{"id": "12740", "locale": "fr-FR", "text": "quel est l'itinéraire le plus proche jusqu'au mcdonalds", "gold": "Route"}
+{"id": "7947", "locale": "zh-CN", "text": "下一场王菲的演唱会安排得怎样", "gold": "Agenda"}
+{"id": "7620", "locale": "ar-SA", "text": "امسح كل المواعيد في التقويم حقي لو سمحت", "gold": "Cancel"}
+{"id": "7688", "locale": "ja-JP", "text": "保留中のリマインダーはありますか", "gold": "Agenda"}
+{"id": "12307", "locale": "de-DE", "text": "such zwei tickets für den dienstag zug nach berlin", "gold": "Ticket"}
+{"id": "4546", "locale": "es-ES", "text": "pon pereza", "gold": "Music"}
+{"id": "12872", "locale": "en-US", "text": "book for me a train ticket to washingdon d. c.", "gold": "Ticket"}
+{"id": "7734", "locale": "zh-CN", "text": "每周五提醒我去商店", "gold": "Schedule"}
+{"id": "12451", "locale": "zh-CN", "text": "搭便车", "gold": "Taxi"}
+{"id": "8677", "locale": "hi-IN", "text": "बैठक हटाएं", "gold": "Cancel"}
+{"id": "11611", "locale": "en-US", "text": "what concerts are due nearby", "gold": "Events"}
+{"id": "9521", "locale": "de-DE", "text": "spiel die anke engelke episode von blind date", "gold": "Radio"}
+{"id": "9065", "locale": "fr-FR", "text": "mettre un événement récurrent sur le calendrier", "gold": "Schedule"}
+{"id": "10086", "locale": "fr-FR", "text": "chercher une recette de pizza", "gold": "Recipe"}
+{"id": "4941", "locale": "en-US", "text": "give me updates on the hurricane news", "gold": "News"}
+{"id": "12470", "locale": "ar-SA", "text": "الصباح", "gold": "Ticket"}
+{"id": "12149", "locale": "ar-SA", "text": "الرياض قطار الحجاز الخامسة مساء هذه الجمعة", "gold": "Ticket"}
+{"id": "10186", "locale": "en-US", "text": "how long do i roast chicken breasts", "gold": "Recipe"}
+{"id": "7086", "locale": "fr-FR", "text": "supprime la réunion aujourd'hui le soir", "gold": "Cancel"}
+{"id": "9615", "locale": "hi-IN", "text": "ऑल इंडिया रेडियो चलाओ", "gold": "Radio"}
+{"id": "12768", "locale": "de-DE", "text": "wie viel kostet ein zug fahrkarte zu berlin", "gold": "Route"}
+{"id": "4835", "locale": "fr-FR", "text": "montre moi les nouvelles du new york times", "gold": "News"}
+{"id": "10218", "locale": "ar-SA", "text": "ما هو وقت طهي بيض مسلوق", "gold": "Recipe"}
+{"id": "9004", "locale": "en-US", "text": "i need a meeting with the c. f. o. on thursday", "gold": "Schedule"}
+{"id": "10041", "locale": "ja-JP", "text": "どうやってクッキーを作ればいいですか", "gold": "Recipe"}
+{"id": "4693", "locale": "es-ES", "text": "poner una alarma a las cinco de la mañana", "gold": "Alarm"}
+{"id": "12680", "locale": "hi-IN", "text": "मुंबई के लिए ट्रेन लेने के लिए मेरे लिए एक टिकट खरीदें", "gold": "Ticket"}
+{"id": "12484", "locale": "es-ES", "text": "a qué hora sale el tren para madrid", "gold": "Route"}
+{"id": "12267", "locale": "de-DE", "text": "wie ist die geplante zeit von deutsche post zu erreichen hamburg", "gold": "Route"}
+{"id": "12373", "locale": "hi-IN", "text": "एक taxi book करो", "gold": "Taxi"}
+{"id": "4741", "locale": "es-ES", "text": "dime cuáles son las últimas noticias", "gold": "News"}
+{"id": "11743", "locale": "es-ES", "text": "qué eventos de la feria del libro se llevarán a cabo la próxima semana en madrid", "gold": "Events"}
+{"id": "10157", "locale": "es-ES", "text": "puedes mostrar una receta de espaguetis", "gold": "Recipe"}
+{"id": "16991", "locale": "zh-CN", "text": "查查陈家明的电子邮件", "gold": "Mail"}
+{"id": "1334", "locale": "fr-FR", "text": "il fait très chaud aujourd'hui n'est-ce pas", "gold": "Weather"}
+{"id": "12834", "locale": "es-ES", "text": "consígueme un billete de tren a huesca hoy", "gold": "Ticket"}
+{"id": "16463", "locale": "ar-SA", "text": "افتح ايميلاتي الجديدة", "gold": "Mail"}
+{"id": "9921", "locale": "ar-SA", "text": "قولي لي كيف أصنع خبز بالثوم", "gold": "Recipe"}
+{"id": "8069", "locale": "ja-JP", "text": "明日の正午三ノ宮のカプリチョーザのランチの予定を入れて", "gold": "Schedule"}
+{"id": "68", "locale": "zh-CN", "text": "播放郭顶的水星记", "gold": "Music"}
+{"id": "12205", "locale": "es-ES", "text": "podrías tener un uber en mi casa en un cuarto de hora", "gold": "Taxi"}
+{"id": "242", "locale": "hi-IN", "text": "भारत में क्या हो रहा है", "gold": "News"}
+{"id": "2211", "locale": "ar-SA", "text": "هل لديك أي من أخبار الجزيرة", "gold": "News"}
+{"id": "12654", "locale": "zh-CN", "text": "请订一张去洛杉矶的火车票", "gold": "Ticket"}
+{"id": "5792", "locale": "en-US", "text": "alarm clock", "gold": "Clock"}
+{"id": "8578", "locale": "ja-JP", "text": "今日八時から十時までの間の会議は何", "gold": "Agenda"}
+{"id": "12325", "locale": "fr-FR", "text": "car et tarif", "gold": "Ticket"}
+{"id": "12006", "locale": "fr-FR", "text": "que se passe t il à paris aujourd'hui", "gold": "Events"}
+{"id": "16176", "locale": "es-ES", "text": "redactar respuesta", "gold": "Send"}
+{"id": "10070", "locale": "zh-CN", "text": "怎么烤土豆", "gold": "Recipe"}
+{"id": "8068", "locale": "de-DE", "text": "nenne mir alle details über das turnier am zweiundzwanzigsten märz", "gold": "Agenda"}
+{"id": "17080", "locale": "hi-IN", "text": "आज की निर्धारित मीटिंग जानकारी के साथ मेरी कंपनी के कर्मचारी को एक ईमेल प्रकाशित करें", "gold": "Send"}
+{"id": "490", "locale": "en-US", "text": "is it hot outside", "gold": "Weather"}
+{"id": "10195", "locale": "hi-IN", "text": "crabmeat के लिए recipe", "gold": "Recipe"}
+{"id": "534", "locale": "en-US", "text": "set a wake up call for ten am", "gold": "Alarm"}
+{"id": "9082", "locale": "en-US", "text": "delete day after event", "gold": "Cancel"}
+{"id": "12627", "locale": "es-ES", "text": "resérvame un billete de tren a chicago para mañana por la mañana antes de las diez", "gold": "Ticket"}
+{"id": "1295", "locale": "ja-JP", "text": "アカデミー賞のニュースが知りたい", "gold": "News"}
+{"id": "5456", "locale": "ja-JP", "text": "ヤフーニュースを読みたいです", "gold": "News"}
+{"id": "16442", "locale": "de-DE", "text": "schicke email an vodafone dass ihr service schlecht ist", "gold": "Send"}
+{"id": "12919", "locale": "zh-CN", "text": "请在滴滴平台上给我订辆车", "gold": "Taxi"}
+{"id": "2643", "locale": "de-DE", "text": "spiel adele", "gold": "Music"}
+{"id": "8895", "locale": "ja-JP", "text": "これらの人々との予定", "gold": "Schedule"}
+{"id": "13024", "locale": "de-DE", "text": "email freund", "gold": "Send"}
+{"id": "6821", "locale": "de-DE", "text": "olly erinnere mich an das picknick im mauerpark", "gold": "Schedule"}
+{"id": "5084", "locale": "es-ES", "text": "poner alarma a las seis de la mañana", "gold": "Alarm"}
+{"id": "9447", "locale": "zh-CN", "text": "请在 pandora 播放流行音乐", "gold": "Radio"}
+{"id": "12888", "locale": "en-US", "text": "get me a taxi to take me to the airport on friday at five thirty am", "gold": "Taxi"}
+{"id": "7255", "locale": "zh-CN", "text": "我明天有什么安排需要取消", "gold": "Cancel"}
+{"id": "17035", "locale": "fr-FR", "text": "donne moi l activité récente de mes mails", "gold": "Mail"}
+{"id": "12712", "locale": "en-US", "text": "find me a ride to the mall of america please", "gold": "Taxi"}
+{"id": "9008", "locale": "en-US", "text": "remove birthday event from my calendar", "gold": "Cancel"}
+{"id": "8697", "locale": "de-DE", "text": "ich haben a treffen mit jens von einundzwanzigsten märz unter zehn", "gold": "Schedule"}
+{"id": "9325", "locale": "de-DE", "text": "stelle es auf die frequenz neunhundertsiebenundneunzig ein", "gold": "Radio"}
+{"id": "8602", "locale": "es-ES", "text": "cuál es la dirección del evento programado para el uno de enero", "gold": "Agenda"}
+{"id": "10924", "locale": "zh-CN", "text": "把周三早上的会去掉", "gold": "Cancel"}
+{"id": "6808", "locale": "fr-FR", "text": "supprime tous les événements de mon agenda", "gold": "Cancel"}
+{"id": "7421", "locale": "fr-FR", "text": "créer une réunion avec un ami", "gold": "Schedule"}
+{"id": "9040", "locale": "de-DE", "text": "leer den dritten juli aus dem kalender", "gold": "Cancel"}
+{"id": "9500", "locale": "ja-JP", "text": "audible でバラカンビートの放送を探して", "gold": "Radio"}
+{"id": "8333", "locale": "zh-CN", "text": "把日历上的每件事情都删除", "gold": "Cancel"}
+{"id": "5638", "locale": "ja-JP", "text": "お店で凍結防止剤買ったほうがいいかな", "gold": "Weather"}
+{"id": "15015", "locale": "es-ES", "text": "como de lejos esta japón de madrid", "gold": "Route"}
+{"id": "7780", "locale": "es-ES", "text": "por favor recuérdame el cumpleaños de andrés", "gold": "Schedule"}
+{"id": "9934", "locale": "fr-FR", "text": "que puis-je cuisiner avec du brocoli et du poulet", "gold": "Recipe"}
+{"id": "12096", "locale": "fr-FR", "text": "qu'est ce qui se passe dans le quartier", "gold": "Events"}
+{"id": "12144", "locale": "fr-FR", "text": "je vais au quartier chinois dans une demi-heure réserve un uber pour moi", "gold": "Taxi"}
+{"id": "6881", "locale": "ja-JP", "text": "カレンダーの次のアポはいつ", "gold": "Agenda"}
+{"id": "11617", "locale": "ja-JP", "text": "帝国劇場では何の展示会か舞台が予定されているの", "gold": "Events"}
+{"id": "9934", "locale": "zh-CN", "text": "我可以用西蓝花和鸡肉做什么", "gold": "Recipe"}
+{"id": "2757", "locale": "zh-CN", "text": "时政上有什么新闻", "gold": "News"}
+{"id": "1525", "locale": "zh-CN", "text": "我想听抒情搖滾歌曲", "gold": "Music"}
+{"id": "6883", "locale": "en-US", "text": "delete the birthday party tomorrow at two p. m.", "gold": "Cancel"}
+{"id": "12654", "locale": "de-DE", "text": "buch bitte ein zug ticket nach hamburg", "gold": "Ticket"}
+{"id": "7727", "locale": "es-ES", "text": "tengo un cumpleaños el lunes fija el evento", "gold": "Schedule"}
+{"id": "12260", "locale": "hi-IN", "text": "मुझे अगले गुरुवार के लिए बोस्टन के लिए एक एमट्रैक टिकट प्राप्त करें बाद में बेहतर होगा", "gold": "Route"}
+{"id": "763", "locale": "en-US", "text": "what is the weather supposed to be like this week", "gold": "Weather"}
+{"id": "3194", "locale": "fr-FR", "text": "siri mets ma playlist pop", "gold": "Music"}
+{"id": "12533", "locale": "ar-SA", "text": "للموقع", "gold": "Route"}
+{"id": "4694", "locale": "hi-IN", "text": "रात के दस बजे के लिए अलार्म सेट करो", "gold": "Alarm"}
+{"id": "885", "locale": "ar-SA", "text": "حط المنبه على ثمنية الصباح", "gold": "Alarm"}
+{"id": "8788", "locale": "fr-FR", "text": "chercher des évènements récents à des dates précises", "gold": "Events"}
+{"id": "10196", "locale": "en-US", "text": "i need some ideas for dinner that are mexican", "gold": "Recipe"}
+{"id": "12854", "locale": "zh-CN", "text": "打开印度铁路餐饮和旅游公司应用程序申请去订票", "gold": "Ticket"}
+{"id": "12886", "locale": "fr-FR", "text": "réserve mon billet de train pour rosanne", "gold": "Ticket"}
+{"id": "4228", "locale": "en-US", "text": "will it be over ninety degrees tomorrow", "gold": "Weather"}
+{"id": "8417", "locale": "de-DE", "text": "lösche alle termine aus meinem kalender", "gold": "Cancel"}
+{"id": "7920", "locale": "ar-SA", "text": "افتح التقويم واحذف كل الأحداث", "gold": "Cancel"}
+{"id": "6035", "locale": "de-DE", "text": "öffne uhr", "gold": "Alarm"}
+{"id": "10129", "locale": "ja-JP", "text": "チキンラーメンのレシピを探して", "gold": "Recipe"}
+{"id": "5636", "locale": "ar-SA", "text": "هل سأحتاج إلى مظلة في هذي العطلة", "gold": "Weather"}
+{"id": "11333", "locale": "de-DE", "text": "arrangiere und spiel alle songs von eminem", "gold": "Music"}
+{"id": "3599", "locale": "de-DE", "text": "stell meinen wecker auf ein uhr", "gold": "Alarm"}
+{"id": "975", "locale": "en-US", "text": "can you tell me what time is it in new york", "gold": "Clock"}
+{"id": "10070", "locale": "de-DE", "text": "wie backe ich eine kartoffel", "gold": "Recipe"}
+{"id": "8783", "locale": "ar-SA", "text": "هو عندي اليوم اي ترتيب", "gold": "Agenda"}
+{"id": "298", "locale": "de-DE", "text": "spiel chopin", "gold": "Music"}
+{"id": "9534", "locale": "zh-CN", "text": "播放九十三点五调频", "gold": "Radio"}
+{"id": "4694", "locale": "en-US", "text": "please set an alarm for ten p. m.", "gold": "Alarm"}
+{"id": "9642", "locale": "hi-IN", "text": "अट्ठानवे दशमलव तीन रेड एफएम चलाएं", "gold": "Radio"}
+{"id": "4127", "locale": "ja-JP", "text": "プレイリストから何か曲を流して", "gold": "Music"}
+{"id": "16135", "locale": "en-US", "text": "send email to enalen i'm going to send the files the next day", "gold": "Send"}
+{"id": "7035", "locale": "hi-IN", "text": "इस महीने के लिए स्पष्ट कैलेंडर", "gold": "Cancel"}
+{"id": "9580", "locale": "fr-FR", "text": "capter une station de radio d'information", "gold": "Radio"}
+{"id": "9023", "locale": "de-DE", "text": "erinnerung für visumantrag donnerstag", "gold": "Schedule"}
+{"id": "9164", "locale": "ja-JP", "text": "今月のカレンダーイベントはあるかな", "gold": "Agenda"}
+{"id": "3620", "locale": "de-DE", "text": "wie ist gerade das wetter in münchen", "gold": "Weather"}
+{"id": "3028", "locale": "en-US", "text": "olly accumulation of snow predictions in buffalo", "gold": "Weather"}
+{"id": "10238", "locale": "es-ES", "text": "encuentra una receta para hacer estofado de pollo", "gold": "Recipe"}
+{"id": "6107", "locale": "fr-FR", "text": "joue jean jacques goldman je te donne", "gold": "Music"}
+{"id": "8078", "locale": "zh-CN", "text": "设置一个下午一点去美容师那里接我的狗", "gold": "Schedule"}
+{"id": "345", "locale": "fr-FR", "text": "quelle sera la température dehors demain", "gold": "Weather"}
+{"id": "8899", "locale": "fr-FR", "text": "détailles", "gold": "Agenda"}
+{"id": "8373", "locale": "zh-CN", "text": "两小时后新的会议通知", "gold": "Schedule"}
+{"id": "626", "locale": "hi-IN", "text": "कृपया मुझे सनम रे सुनने दें", "gold": "Music"}
+{"id": "4674", "locale": "hi-IN", "text": "मोदी की अगली प्रेस कॉन्फ्रेंस कब है", "gold": "News"}
+{"id": "12394", "locale": "hi-IN", "text": "मेरे लिए मुरादाबाद के लिए आज की रेलगाड़ी का टिकट खरीदें", "gold": "Ticket"}
+{"id": "6079", "locale": "zh-CN", "text": "闹钟", "gold": "Alarm"}
+{"id": "13107", "locale": "de-DE", "text": "plane ein treffen mit meinem kollegen", "gold": "Schedule"}
+{"id": "12575", "locale": "en-US", "text": "i need to go to lyon book a train ticket", "gold": "Ticket"}
+{"id": "9343", "locale": "de-DE", "text": "bitte spiel das radio", "gold": "Radio"}
+{"id": "12134", "locale": "fr-FR", "text": "quand est le prochain train pour cornwall", "gold": "Route"}
+{"id": "2641", "locale": "de-DE", "text": "was gibt es neues zu kanzler kurz", "gold": "News"}
+{"id": "3242", "locale": "hi-IN", "text": "क्या तुम एक सौ तीस का अलार्म लगा सकती हो", "gold": "Alarm"}
+{"id": "2009", "locale": "es-ES", "text": "cómo estará el tiempo esta semana", "gold": "Weather"}
+{"id": "12119", "locale": "ar-SA", "text": "لو سمحت دور لي على الفعاليات اللي في المنطقة حقي", "gold": "Events"}
+{"id": "7523", "locale": "ar-SA", "text": "ايش صار مع الاجتماع امس", "gold": "Agenda"}
+{"id": "6169", "locale": "zh-CN", "text": "确认这周的天气报告", "gold": "Weather"}
+{"id": "6927", "locale": "es-ES", "text": "eliminar todos los eventos e información", "gold": "Cancel"}
+{"id": "7766", "locale": "de-DE", "text": "gibt es einen weg meinen kalender für den monat zu bereinigen", "gold": "Cancel"}
+{"id": "4317", "locale": "es-ES", "text": "poner una alarma para las diez en punto mañana por la mañana", "gold": "Alarm"}
+{"id": "4823", "locale": "zh-CN", "text": "十天预报", "gold": "Weather"}
+{"id": "12840", "locale": "zh-CN", "text": "到中央车站去哪条路最快", "gold": "Route"}
+{"id": "11732", "locale": "en-US", "text": "what's going on around me", "gold": "Events"}
+{"id": "8896", "locale": "ar-SA", "text": "احذف كل شي على جدولي اليوم", "gold": "Cancel"}
+{"id": "12302", "locale": "es-ES", "text": "dirígeme a la estación de ferrocarril más cercana", "gold": "Route"}
+{"id": "1209", "locale": "de-DE", "text": "kannst du mir ein gesundes essen zum abendessen vorschlagen", "gold": "Recipe"}
+{"id": "7300", "locale": "ar-SA", "text": "حدد تذكير عشان زيارة والدي غدا", "gold": "Schedule"}
+{"id": "4117", "locale": "ar-SA", "text": "ممكن تشغلي موسيقى رقص", "gold": "Music"}
+{"id": "6317", "locale": "hi-IN", "text": "आज की खबरों में कुछ भी दिलचस्प", "gold": "News"}
+{"id": "12478", "locale": "hi-IN", "text": "आज रात दस बजे के बाद के लिए उपलब्ध एक uber ड्राइवर खोजें", "gold": "Taxi"}
+{"id": "16601", "locale": "zh-CN", "text": "我想给 jack at gmail dot com 发送电子邮件", "gold": "Send"}
+{"id": "3242", "locale": "fr-FR", "text": "pouvez-vous régler l'alarme pour cent trente", "gold": "Alarm"}
+{"id": "217", "locale": "hi-IN", "text": "क्या बाहर बारिश हो रही है", "gold": "Weather"}
+{"id": "9926", "locale": "ar-SA", "text": "كم مدة طبخ المكرونة", "gold": "Recipe"}
+{"id": "1901", "locale": "es-ES", "text": "actualizarme con los resultados de las elecciones", "gold": "News"}
+{"id": "4301", "locale": "fr-FR", "text": "mets de la musique par phoenix", "gold": "Music"}
+{"id": "15805", "locale": "es-ES", "text": "envía un correo a david sobre la reunión de mañana david podemos reunirnos en la tarde", "gold": "Send"}
+{"id": "7131", "locale": "zh-CN", "text": "在我的日历上删除十号的婚礼", "gold": "Cancel"}
+{"id": "9340", "locale": "es-ES", "text": "enciende el emisora novecientos cincuenta y uno", "gold": "Radio"}
+{"id": "8714", "locale": "ja-JP", "text": "次の予定をカレンダーから削除して", "gold": "Cancel"}
+{"id": "4840", "locale": "en-US", "text": "play uptown girl by billy joel", "gold": "Music"}
+{"id": "9256", "locale": "de-DE", "text": "mach das radio an", "gold": "Radio"}
+{"id": "4291", "locale": "hi-IN", "text": "क्या मुझे आज काम करने के लिए छाता लाने की आवश्यकता होगी", "gold": "Weather"}
+{"id": "7341", "locale": "fr-FR", "text": "supprimer le prochain événement du calendrier", "gold": "Cancel"}
+{"id": "7134", "locale": "hi-IN", "text": "आयोजानो पर आगे क्या करना है", "gold": "Agenda"}
+{"id": "12741", "locale": "ja-JP", "text": "下町に行くにはどの通りを通るか", "gold": "Route"}
+{"id": "8192", "locale": "zh-CN", "text": "那次活动发生了什么事", "gold": "Events"}
+{"id": "12470", "locale": "hi-IN", "text": "सुबह जाने के लिए टिकट बुक करें", "gold": "Ticket"}
+{"id": "12625", "locale": "zh-CN", "text": "你能告诉我去安娜堡的火车时间吗", "gold": "Route"}
+{"id": "12372", "locale": "ar-SA", "text": "أوبر", "gold": "Taxi"}
+{"id": "15858", "locale": "ja-JP", "text": "メールを使ってこのメッセージを伝える。", "gold": "Send"}
+{"id": "12236", "locale": "es-ES", "text": "reservar uber desde mi casa", "gold": "Taxi"}
+{"id": "16025", "locale": "fr-FR", "text": "peux-tu envoyer un e-mail à mon ami pierre pour dire que je suis occupé demain", "gold": "Send"}
+{"id": "9512", "locale": "zh-CN", "text": "播放一零二点四台 the buzz", "gold": "Radio"}
+{"id": "2112", "locale": "es-ES", "text": "dame la hora en madrid", "gold": "Clock"}
+{"id": "9355", "locale": "hi-IN", "text": "रेडियो चालू", "gold": "Radio"}
+{"id": "12781", "locale": "de-DE", "text": "bestelle mir ein taxi mit uber", "gold": "Taxi"}
+{"id": "12144", "locale": "ja-JP", "text": "一時間半に名古屋にいくタクシーを予約してください", "gold": "Taxi"}
+{"id": "12706", "locale": "ar-SA", "text": "قطار تذكرة هذا الوقت", "gold": "Ticket"}
+{"id": "7136", "locale": "zh-CN", "text": "提醒我明天有一个预约", "gold": "Schedule"}
+{"id": "12656", "locale": "es-ES", "text": "necesito un taxi mañana a las ocho de la mañana para ir al trabajo", "gold": "Taxi"}
+{"id": "16319", "locale": "en-US", "text": "reply to all", "gold": "Send"}
+{"id": "2590", "locale": "en-US", "text": "what's happening in world news today", "gold": "News"}
+{"id": "6929", "locale": "zh-CN", "text": "清除所有事项和日程", "gold": "Cancel"}
+{"id": "12550", "locale": "ar-SA", "text": "حدد لي الاتجاهات الى برج خليفة", "gold": "Route"}
+{"id": "610", "locale": "de-DE", "text": "ich möchte morgen bitte um sechs uhr aufwachen", "gold": "Alarm"}
+{"id": "12408", "locale": "zh-CN", "text": "最近的苹果商店的地址", "gold": "Route"}
+{"id": "8258", "locale": "de-DE", "text": "mehr über das konzert im gleis zweiundzwanzig", "gold": "Agenda"}
+{"id": "5216", "locale": "zh-CN", "text": "给我看最新的新闻", "gold": "News"}
+{"id": "12461", "locale": "de-DE", "text": "kaufe zug ticket", "gold": "Ticket"}
+{"id": "5232", "locale": "de-DE", "text": "wieviele tore hat nadine angerer gestern geschossen", "gold": "News"}
+{"id": "5672", "locale": "zh-CN", "text": "日本东京现在几点了", "gold": "Clock"}
+{"id": "11762", "locale": "fr-FR", "text": "quels événements se déroulent à paris", "gold": "Events"}
+{"id": "9097", "locale": "es-ES", "text": "recuerda reinciar los eventos que lo necesiten", "gold": "Schedule"}
+{"id": "12284", "locale": "ar-SA", "text": "قطار شارع زايد", "gold": "Route"}
+{"id": "16573", "locale": "en-US", "text": "email message to address", "gold": "Send"}
+{"id": "9951", "locale": "hi-IN", "text": "मुझे भोजन के लिए निर्देश दें", "gold": "Recipe"}
+{"id": "1223", "locale": "fr-FR", "text": "quel est le bulletin météo pour mardi", "gold": "Weather"}
+{"id": "9978", "locale": "ar-SA", "text": "هل يمكنك أن تعرض فيديوهات طبخ خليجي", "gold": "Recipe"}
+{"id": "2991", "locale": "hi-IN", "text": "ट्रेंडिंग तकनीक समाचार", "gold": "News"}
+{"id": "15836", "locale": "de-DE", "text": "öffne meine neueste email und antworte darauf", "gold": "Send"}
+{"id": "9593", "locale": "fr-FR", "text": "joue ma station favoris à vingt et une heure", "gold": "Radio"}
+{"id": "12464", "locale": "hi-IN", "text": "कल सुबह आठ बजे एक टैक्सी चाहिए", "gold": "Taxi"}
+{"id": "16945", "locale": "hi-IN", "text": "मेरे पास क्या मेल है", "gold": "Mail"}
+{"id": "9425", "locale": "zh-CN", "text": "奥利我想听中国之声", "gold": "Radio"}
+{"id": "1726", "locale": "es-ES", "text": "cuál será la temperatura más alta la próxima semana", "gold": "Weather"}
+{"id": "4481", "locale": "es-ES", "text": "podré salirme con pantalones cortos hoy", "gold": "Weather"}
+{"id": "9382", "locale": "ar-SA", "text": "شغل لي بي بي سي أربعة طال عمرك", "gold": "Radio"}
+{"id": "12352", "locale": "hi-IN", "text": "कल सुबह के लिए हवाई अड्डे के लिए टैक्सी बुक करें", "gold": "Taxi"}
+{"id": "10210", "locale": "zh-CN", "text": "没有更多评论", "gold": "Recipe"}
+{"id": "8655", "locale": "en-US", "text": "add an event starting at three p. m. in goshen new york on may fifth for dan's graduation", "gold": "Schedule"}
+{"id": "8434", "locale": "de-DE", "text": "lösche die veranstaltung um dreizehn uhr aus meinem plan", "gold": "Cancel"}
+{"id": "8612", "locale": "ar-SA", "text": "احذف غدا الخميس من قائمتي", "gold": "Cancel"}
+{"id": "7007", "locale": "ar-SA", "text": "موعد لسارة بكره", "gold": "Schedule"}
+{"id": "16723", "locale": "de-DE", "text": "kannst du sehen um was in der mail von andreas an mich geht", "gold": "Mail"}
+{"id": "4360", "locale": "es-ES", "text": "quiero escuchar música genial", "gold": "Music"}
+{"id": "12096", "locale": "zh-CN", "text": "附近发生了什么", "gold": "Events"}
+{"id": "1268", "locale": "fr-FR", "text": "ta recette de steak était superbe", "gold": "Recipe"}
+{"id": "8729", "locale": "ja-JP", "text": "週間アポイントのリマインダー", "gold": "Schedule"}
+{"id": "8778", "locale": "ar-SA", "text": "سجل معلومات زواج راشد في التقويم", "gold": "Schedule"}
+{"id": "1268", "locale": "zh-CN", "text": "你的牛排食谱很棒", "gold": "Recipe"}
+{"id": "9518", "locale": "fr-FR", "text": "mets les informations sur nrj", "gold": "Radio"}
+{"id": "2783", "locale": "en-US", "text": "what is the date of next saturday", "gold": "Clock"}
+{"id": "3547", "locale": "hi-IN", "text": "क्या यह शुक्रवार को समुद्र तट पर अच्छा रहेगा", "gold": "Weather"}
+{"id": "16037", "locale": "ar-SA", "text": "تكفى حدث صندوق الوارد حقي في gmail", "gold": "Mail"}
+{"id": "2563", "locale": "ar-SA", "text": "حط منبه عالساعة ثمانية بكره الصبح", "gold": "Alarm"}
+{"id": "16580", "locale": "ja-JP", "text": "金曜に追加した秀樹の新しいメールアドレスを探して", "gold": "Mail"}
+{"id": "12505", "locale": "ar-SA", "text": "العربية قطار الرياض", "gold": "Route"}
+{"id": "12840", "locale": "ja-JP", "text": "東京駅への一番早い行き方は", "gold": "Route"}
+{"id": "6079", "locale": "ja-JP", "text": "アラーム", "gold": "Alarm"}
+{"id": "11621", "locale": "ar-SA", "text": "ايش الفعاليات اللي قاعدة تصير قربي", "gold": "Events"}
+{"id": "7305", "locale": "en-US", "text": "add to the calendar a reunion event for this afternoon", "gold": "Schedule"}
+{"id": "10237", "locale": "es-ES", "text": "encuentra una receta fácil de leche de almendras", "gold": "Recipe"}
+{"id": "906", "locale": "ar-SA", "text": "ابحث عن الطقس في الاسبوع الجاي بالنسبة لي من فضلك", "gold": "Weather"}
+{"id": "4850", "locale": "hi-IN", "text": "अब से पांच मिनट के लिए अलार्म सेट करें", "gold": "Alarm"}
+{"id": "15798", "locale": "hi-IN", "text": "मेरा इनबॉक्स चेक करें", "gold": "Mail"}
+{"id": "8707", "locale": "zh-CN", "text": "告诉我的即将到来的事项", "gold": "Agenda"}
+{"id": "2200", "locale": "es-ES", "text": "cuántas semanas faltan para navidad", "gold": "Clock"}
+{"id": "9599", "locale": "en-US", "text": "pdr am radio", "gold": "Radio"}
+{"id": "538", "locale": "es-ES", "text": "pon una alarma a la una de la tarde", "gold": "Alarm"}
+{"id": "6858", "locale": "zh-CN", "text": "在日历中与以下人员设置以下事件", "gold": "Schedule"}
+{"id": "12711", "locale": "es-ES", "text": "configurar uber", "gold": "Taxi"}
+{"id": "16294", "locale": "ar-SA", "text": "اقرا الايميلات حقي الي ما قريناها", "gold": "Mail"}
+{"id": "12625", "locale": "fr-FR", "text": "pouvez-vous me donner les horaires de train pour ann arbor", "gold": "Route"}
+{"id": "17006", "locale": "de-DE", "text": "es dort irgendein neu emails", "gold": "Mail"}
+{"id": "7239", "locale": "hi-IN", "text": "आठ बजे याद दिलाना मेरी दवा लेने के लिए", "gold": "Schedule"}
+{"id": "1346", "locale": "ar-SA", "text": "مائة ألف ومائتان وسبعة عشر", "gold": "Clock"}
+{"id": "9214", "locale": "en-US", "text": "open pandora play rock station", "gold": "Radio"}
+{"id": "480", "locale": "hi-IN", "text": "मुझे समय बताओ", "gold": "Clock"}
+{"id": "12888", "locale": "ja-JP", "text": "金曜日の午前五時半に空港までのタクシーを手配してくれ", "gold": "Taxi"}
+{"id": "8668", "locale": "en-US", "text": "in the last year how many hours have i been in meetings", "gold": "Agenda"}
+{"id": "4836", "locale": "de-DE", "text": "gibt es irgendwelche nachrichten", "gold": "News"}
+{"id": "8903", "locale": "en-US", "text": "tell about latest events", "gold": "Agenda"}
+{"id": "9614", "locale": "hi-IN", "text": "हिंदी एफ. एम में ट्यून करें। ।", "gold": "Radio"}
+{"id": "11385", "locale": "ja-JP", "text": "私の music ファイルを再生してもらえませんか", "gold": "Music"}
+{"id": "12055", "locale": "zh-CN", "text": "今天的当地活动", "gold": "Events"}
+{"id": "617", "locale": "es-ES", "text": "qué día de la semana es acción de gracias", "gold": "Clock"}
+{"id": "15939", "locale": "ja-JP", "text": "この連絡先に次のメッセージをメールで送ってください", "gold": "Send"}
+{"id": "11998", "locale": "hi-IN", "text": "मुझे बताओ मेरे शहर में क्या हो रहा है", "gold": "Events"}
+{"id": "541", "locale": "ar-SA", "text": "قم بتشغيل أغنية الاماكن", "gold": "Music"}
+{"id": "7131", "locale": "fr-FR", "text": "supprime le mariage du dix de mon calendrier", "gold": "Cancel"}
+{"id": "5561", "locale": "ar-SA", "text": "أقرأ لي أخبار اليوم", "gold": "News"}
+{"id": "12764", "locale": "fr-FR", "text": "réserve un billet de train pour", "gold": "Ticket"}
+{"id": "9049", "locale": "hi-IN", "text": "मंगलवार चार पी. एम के लिए अलार्म सेट करें", "gold": "Alarm"}
+{"id": "12055", "locale": "en-US", "text": "today's local events", "gold": "Events"}
+{"id": "2675", "locale": "hi-IN", "text": "प्लेलिस्ट खोलें", "gold": "Music"}
+{"id": "11596", "locale": "de-DE", "text": "gibt es in der nähe von berlin hundeshows", "gold": "Events"}
+{"id": "16833", "locale": "es-ES", "text": "hola tengo algún nuevo correo electrónico", "gold": "Mail"}
+{"id": "7732", "locale": "es-ES", "text": "establecer el cumpleaños de javier para cada tres de junio", "gold": "Schedule"}
+{"id": "9968", "locale": "hi-IN", "text": "सफ़ेद वाइन के बदले क्या इस्तेमाल कर सकते हैं", "gold": "Recipe"}
+{"id": "12617", "locale": "en-US", "text": "please send me info on how to go about purchasing a train ticket to new york", "gold": "Route"}
+{"id": "387", "locale": "ja-JP", "text": "ブレグジットの新着ニュースがあったらすぐに教えて", "gold": "News"}
+{"id": "8788", "locale": "ja-JP", "text": "特定の日付に起きた最近の出来事を検索する", "gold": "Events"}
+{"id": "16279", "locale": "zh-CN", "text": "把消息发送电子邮件写嗨兄弟今晚来吃晚饭", "gold": "Send"}
+{"id": "3721", "locale": "de-DE", "text": "olly wie spät ist es augenblicklich in deutschland", "gold": "Clock"}
+{"id": "2467", "locale": "fr-FR", "text": "y a-t-il un moyen d'obtenir les dernières nouvelles sur trump", "gold": "News"}
+{"id": "12904", "locale": "de-DE", "text": "buch bitte das nächste taxi", "gold": "Taxi"}
+{"id": "16027", "locale": "ar-SA", "text": "سلام ابدأ email لزميلي في الشغل", "gold": "Send"}
+{"id": "9280", "locale": "es-ES", "text": "por favor sintonice el canal de radio", "gold": "Radio"}
+{"id": "12302", "locale": "zh-CN", "text": "告诉我最近的火车站怎么走", "gold": "Route"}
+{"id": "5567", "locale": "hi-IN", "text": "पच्चीस मई को शाम पांच बजे अलार्म लगाओ", "gold": "Alarm"}
+{"id": "6948", "locale": "es-ES", "text": "cuántas reuniones tengo yo esta semana", "gold": "Agenda"}
+{"id": "2943", "locale": "ja-JP", "text": "今日の日付は", "gold": "Clock"}
+{"id": "4853", "locale": "de-DE", "text": "stelle meinen wecker", "gold": "Alarm"}
+{"id": "5362", "locale": "hi-IN", "text": "अगले हफ्ते में चौबीस कब आता है", "gold": "Clock"}
+{"id": "10039", "locale": "en-US", "text": "show me the recipe for cookies", "gold": "Recipe"}
+{"id": "12363", "locale": "hi-IN", "text": "मेरे सबसे नज़दीकी टैक्सी बुक करो", "gold": "Taxi"}
+{"id": "8928", "locale": "hi-IN", "text": "बैठकें कब हैं", "gold": "Agenda"}
+{"id": "1196", "locale": "zh-CN", "text": "今天天气情况怎么样啊", "gold": "Weather"}
+{"id": "3261", "locale": "fr-FR", "text": "quelle est l'heure centrale actuelle", "gold": "Clock"}
+{"id": "7555", "locale": "ja-JP", "text": "ミーティングの人に電話して", "gold": "Schedule"}
+{"id": "17009", "locale": "es-ES", "text": "revisa mi bandeja de entrada por mí", "gold": "Mail"}
+{"id": "5862", "locale": "en-US", "text": "is this the hottest day in mangalore", "gold": "Weather"}
+{"id": "17076", "locale": "ar-SA", "text": "وصلتني أي ايميلات من سليمان اليوم", "gold": "Mail"}
+{"id": "12488", "locale": "ja-JP", "text": "来週の火曜日に島根行きの電車の切符を予約してくれないかな", "gold": "Ticket"}
+{"id": "9049", "locale": "zh-CN", "text": "设置一个星期二下午四点的闹钟", "gold": "Alarm"}
+{"id": "1466", "locale": "en-US", "text": "is it going to snow this week", "gold": "Weather"}
+{"id": "16214", "locale": "ar-SA", "text": "مين اللي أرسلوا لي اخر إيميلات وإيش هي مواضيع كل إيميل", "gold": "Mail"}
+{"id": "5028", "locale": "de-DE", "text": "ist der dreiundzwanzigste april ein samstag", "gold": "Clock"}
+{"id": "11621", "locale": "de-DE", "text": "welche veranstaltungen finden in der nähe von mir statt", "gold": "Events"}
+{"id": "6105", "locale": "ar-SA", "text": "مرحباً أولي كيف هو الطقس في مكة", "gold": "Weather"}
+{"id": "6144", "locale": "ja-JP", "text": "翌月の天気を教えて", "gold": "Weather"}
+{"id": "17093", "locale": "en-US", "text": "send email to marissa", "gold": "Send"}
+{"id": "8059", "locale": "hi-IN", "text": "क्या यह सप्ताह कचरा उठाने का सप्ताह है", "gold": "Agenda"}
+{"id": "6952", "locale": "de-DE", "text": "mach kalender leer", "gold": "Cancel"}
+{"id": "7184", "locale": "fr-FR", "text": "je veux aller à l'anniversaire de sally samedi à vingt deux heures", "gold": "Schedule"}
+{"id": "3123", "locale": "ja-JP", "text": "何か曲を流して", "gold": "Music"}
+{"id": "9215", "locale": "ja-JP", "text": "radico でロックをかけて", "gold": "Radio"}
+{"id": "12247", "locale": "hi-IN", "text": "क्या आप मुझे दिल्ली के लिए अगली चार निर्धारित ट्रेनों के बारे में बता सकते हैं", "gold": "Route"}
+{"id": "5788", "locale": "zh-CN", "text": "外面很冷", "gold": "Weather"}
+{"id": "11906", "locale": "es-ES", "text": "cuéntame sobre las actividades en mi área este fin de semana", "gold": "Events"}
+{"id": "12125", "locale": "ja-JP", "text": "ヘイ olly 水曜日のマンチェスター行きの電車に乗りたいです", "gold": "Ticket"}
+{"id": "3865", "locale": "ja-JP", "text": "ちょうど今行われている京都大学の二試合のスコアは？", "gold": "News"}
+{"id": "12149", "locale": "en-US", "text": "olly book a ticket to paris on eurostar at five p. m. this friday", "gold": "Ticket"}
+{"id": "9453", "locale": "en-US", "text": "play famosa radio for me", "gold": "Radio"}
+{"id": "8549", "locale": "en-US", "text": "please cancel the next event on the calendar", "gold": "Cancel"}
+{"id": "2763", "locale": "de-DE", "text": "zeig mir die zeit", "gold": "Clock"}
+{"id": "7260", "locale": "hi-IN", "text": "कल दोपहर तीन बजे का मीटिंग का एक रिमाइंडर लगाओ", "gold": "Schedule"}
+{"id": "12587", "locale": "de-DE", "text": "wie ist der bahn fahrplan von berlin nach hamburg", "gold": "Route"}
+{"id": "8984", "locale": "hi-IN", "text": "मेरे कैलेंडर से अंकित का जन्मदिन मिटायें", "gold": "Cancel"}
+{"id": "16026", "locale": "fr-FR", "text": "recherche le délais de matthew", "gold": "Mail"}
+{"id": "10017", "locale": "hi-IN", "text": "तुम मटर की सब्जी कैसे बनाती हो", "gold": "Recipe"}
+{"id": "6991", "locale": "en-US", "text": "latest events", "gold": "Agenda"}
+{"id": "7846", "locale": "ja-JP", "text": "今週はどんなリマインダーがありますか", "gold": "Agenda"}
+{"id": "10037", "locale": "es-ES", "text": "dame las mejores ideas para cocinar", "gold": "Recipe"}
+{"id": "16132", "locale": "hi-IN", "text": "मैं चाहता हूँ यह नया ईमेल मेरे कॉन्टेक्ट्स में ऐड किया जाए", "gold": "Send"}
+{"id": "12181", "locale": "en-US", "text": "send an uber to me right now", "gold": "Taxi"}
+{"id": "1430", "locale": "de-DE", "text": "finde und spiel alle lieder von kate perry und spiel sie ohne zufällige wiedergabe ab", "gold": "Music"}
+{"id": "9369", "locale": "en-US", "text": "go to my favorite radio channel", "gold": "Radio"}
+{"id": "12651", "locale": "de-DE", "text": "ich möchte gehen d. k. b. gib mir eine anleitung", "gold": "Route"}
+{"id": "12455", "locale": "en-US", "text": "what are the train times on the twenty third to clarksville", "gold": "Route"}
+{"id": "601", "locale": "fr-FR", "text": "démarrer l'alarme", "gold": "Alarm"}
+{"id": "1558", "locale": "hi-IN", "text": "मेरे लिए कुछ pop बजाओ", "gold": "Music"}
+{"id": "2993", "locale": "en-US", "text": "play next song", "gold": "Music"}
+{"id": "16929", "locale": "de-DE", "text": "antworte auf jürgens email mit der antwort sechs dreißig", "gold": "Send"}
+{"id": "12854", "locale": "ja-JP", "text": "irctc アプリを開きチケットの予約に移動します", "gold": "Ticket"}
+{"id": "10058", "locale": "fr-FR", "text": "combien de tasses y a-t-il dans un quart", "gold": "Recipe"}
+{"id": "5494", "locale": "ar-SA", "text": "ما هو المنطق", "gold": "News"}
+{"id": "16085", "locale": "ar-SA", "text": "email مهند الخالدي", "gold": "Send"}
+{"id": "6985", "locale": "es-ES", "text": "cuál es mi horario de tarde de mañana", "gold": "Agenda"}
+{"id": "12781", "locale": "zh-CN", "text": "向汽车租赁公司申请一辆出租车", "gold": "Taxi"}
+{"id": "536", "locale": "hi-IN", "text": "दोपहर तीन बजे के लिए अलार्म लगाओ", "gold": "Alarm"}
+{"id": "2825", "locale": "es-ES", "text": "en qué día cae el diez de abril", "gold": "Clock"}
+{"id": "12923", "locale": "en-US", "text": "hey what time can i catch the nearest train to me", "gold": "Route"}
+{"id": "12627", "locale": "ar-SA", "text": "قطار تذكرة الرياض غدا صباحا العاشرة", "gold": "Ticket"}
+{"id": "7738", "locale": "en-US", "text": "delete grocery shopping from my saturday schedule", "gold": "Cancel"}
+{"id": "5744", "locale": "zh-CN", "text": "明年我的生日是周几", "gold": "Clock"}
+{"id": "1615", "locale": "es-ES", "text": "envíame una alerta sobre todos los nuevos temas de política", "gold": "News"}
+{"id": "12715", "locale": "de-DE", "text": "ruf ein taxi dass mich jetzt sofort auflesen soll", "gold": "Taxi"}
+{"id": "9999", "locale": "de-DE", "text": "wie lange sollte ich pizza im ofen backen damit sie perfekt knusprig wird", "gold": "Recipe"}
+{"id": "536", "locale": "en-US", "text": "make an alarm for three p. m.", "gold": "Alarm"}
+{"id": "2144", "locale": "ar-SA", "text": "في أي يوم كان تارخ الميلاد حقي", "gold": "Clock"}
+{"id": "11762", "locale": "ja-JP", "text": "新宿で何かイベントをやっている", "gold": "Events"}
+{"id": "251", "locale": "de-DE", "text": "olly death metal jetzt", "gold": "Music"}
+{"id": "3713", "locale": "es-ES", "text": "toca mi canción country favorita", "gold": "Music"}
+{"id": "3970", "locale": "zh-CN", "text": "现在天气怎么样啊", "gold": "Weather"}
+{"id": "12706", "locale": "es-ES", "text": "reservar billete de tren para esta hora", "gold": "Ticket"}
+{"id": "7999", "locale": "ja-JP", "text": "三月七日に予定された父兄会を削除してください", "gold": "Cancel"}
+{"id": "16770", "locale": "en-US", "text": "find contact", "gold": "Mail"}
+{"id": "12260", "locale": "zh-CN", "text": "给我一张下周四去波士顿的美铁车票越晚越好", "gold": "Route"}
+{"id": "8834", "locale": "ja-JP", "text": "今週の残りのミーティングは全て破棄して", "gold": "Cancel"}
+{"id": "11596", "locale": "hi-IN", "text": "क्या दिल्ली शहर के पास डॉग शो चल रहे हैं", "gold": "Events"}
+{"id": "4318", "locale": "zh-CN", "text": "十点叫我起床", "gold": "Alarm"}
+{"id": "12565", "locale": "es-ES", "text": "me gustaría una lista de todos los precios de los billetes de tren para esta ubicación por favor", "gold": "Route"}
+{"id": "10242", "locale": "ar-SA", "text": "ابحث عن وصفة الوجبة", "gold": "Recipe"}
+{"id": "8548", "locale": "ar-SA", "text": "امسح الموعد الجاي من التقويم", "gold": "Cancel"}
+{"id": "232", "locale": "es-ES", "text": "poner una alarma a las seis de la mañana", "gold": "Alarm"}
+{"id": "3868", "locale": "de-DE", "text": "was ist die schlagzeile der frankfurter rundschau", "gold": "News"}
+{"id": "17034", "locale": "fr-FR", "text": "donne moi tous mes e-mails récents", "gold": "Mail"}
+{"id": "1902", "locale": "zh-CN", "text": "分析人士对新移民政策有何看法", "gold": "News"}
+{"id": "12899", "locale": "en-US", "text": "reserve a seat for me on the train march twentieth", "gold": "Ticket"}
+{"id": "7244", "locale": "es-ES", "text": "cuando empezará el partido", "gold": "Agenda"}
+{"id": "12372", "locale": "zh-CN", "text": "给我找一辆滴滴顺风车", "gold": "Taxi"}
+{"id": "4519", "locale": "ar-SA", "text": "يوم في الثاني والعشرين من أبريل", "gold": "Clock"}
+{"id": "12527", "locale": "de-DE", "text": "geben sie mir die nummer für lokal taxi unternehmen", "gold": "Taxi"}
+{"id": "11658", "locale": "es-ES", "text": "dónde está el festival gastronómico esta noche", "gold": "Events"}
+{"id": "16393", "locale": "en-US", "text": "list the subjects and senders of all emails to me in the last week", "gold": "Mail"}
+{"id": "12368", "locale": "hi-IN", "text": "मैं नैनीताल कैसे पहुँचूँ", "gold": "Route"}
+{"id": "1333", "locale": "fr-FR", "text": "il fait chaud aujourd'hui n'est-ce pas", "gold": "Weather"}
+{"id": "2179", "locale": "fr-FR", "text": "peux tu me dire s'il te plait les conditions météos actuelles", "gold": "Weather"}
+{"id": "4114", "locale": "fr-FR", "text": "ajoute plein de céline dion et de jacques brel à la liste de lecture", "gold": "Music"}
+{"id": "6778", "locale": "zh-CN", "text": "我今天有事吗", "gold": "Agenda"}
+{"id": "11876", "locale": "de-DE", "text": "welche aktivitäten finden in meiner nähe statt", "gold": "Events"}
+{"id": "11980", "locale": "de-DE", "text": "zeige mir alle veranstaltungen in münchen", "gold": "Events"}
+{"id": "12363", "locale": "ar-SA", "text": "ليا أقرب taxi", "gold": "Taxi"}
+{"id": "8786", "locale": "de-DE", "text": "suche nach urlaub an meinem standort", "gold": "Events"}
+{"id": "10135", "locale": "en-US", "text": "search for gluten free menus", "gold": "Recipe"}
+{"id": "9454", "locale": "fr-FR", "text": "trouve-moi de la musique radio de nrj", "gold": "Radio"}
+{"id": "12439", "locale": "es-ES", "text": "cómo voy a málaga desde zamora", "gold": "Route"}
+{"id": "11729", "locale": "fr-FR", "text": "faire une liste de choses à faire lors de la visite du parc montsouris", "gold": "Events"}
+{"id": "16611", "locale": "ar-SA", "text": "أرسل email لأخويه قوله أنا أحبك", "gold": "Send"}
+{"id": "6760", "locale": "es-ES", "text": "cancela mi llamada diaria de las cinco de la tarde", "gold": "Cancel"}
+{"id": "9391", "locale": "en-US", "text": "please open my f. m. radio and play nine hundred and eighty seven", "gold": "Radio"}
+{"id": "12136", "locale": "fr-FR", "text": "quel est le meilleur chemin vers la france", "gold": "Route"}
+{"id": "17082", "locale": "es-ES", "text": "recibí algún nuevo correo hoy de ana", "gold": "Mail"}
+{"id": "16140", "locale": "zh-CN", "text": "显示最近收到的所有带有时间戳的邮件", "gold": "Mail"}
+{"id": "7682", "locale": "ar-SA", "text": "دور واحذف كل مواعيد نهاية الأسبوع مع مسعود الحسن", "gold": "Cancel"}
+{"id": "8786", "locale": "ar-SA", "text": "دور عالإجازات في الموقع حقي", "gold": "Events"}
+{"id": "4791", "locale": "hi-IN", "text": "आज क्या है", "gold": "Clock"}
+{"id": "8788", "locale": "zh-CN", "text": "搜索特定日期最近发生的事情", "gold": "Events"}
+{"id": "3956", "locale": "en-US", "text": "alert me in three hours", "gold": "Alarm"}
+{"id": "2936", "locale": "en-US", "text": "play my second playlist", "gold": "Music"}
+{"id": "11712", "locale": "es-ES", "text": "dime todos los eventos locales", "gold": "Events"}
+{"id": "12298", "locale": "zh-CN", "text": "咱们打辆出租车吧", "gold": "Taxi"}
+{"id": "11712", "locale": "zh-CN", "text": "告诉我全部本地活动", "gold": "Events"}
+{"id": "5943", "locale": "es-ES", "text": "comercio internacional y mercado empresarial", "gold": "News"}
+{"id": "3041", "locale": "ja-JP", "text": "オリー、話題のニューストピックのトレンドを教えて", "gold": "News"}
+{"id": "6571", "locale": "fr-FR", "text": "qu'est ce qui se passe à paris", "gold": "Events"}
+{"id": "7401", "locale": "hi-IN", "text": "कल उसके साथ वैलेंटाइन डे जोड़ें", "gold": "Schedule"}
+{"id": "9612", "locale": "de-DE", "text": "welche sender spielen heute früh gute musik", "gold": "Radio"}
+{"id": "12165", "locale": "es-ES", "text": "reservar mi silla clase ac billete de tren de manhattan a nueva york", "gold": "Ticket"}
+{"id": "107", "locale": "ar-SA", "text": "شغلل كان يا مكان", "gold": "Music"}
+{"id": "16232", "locale": "hi-IN", "text": "olly कृपया बबलू के ईमेल का यह कहते हुए जवाब दें कि उनका विचार शानदार है", "gold": "Send"}
+{"id": "4424", "locale": "de-DE", "text": "wird es diese woche überhaupt regnen", "gold": "Weather"}
+{"id": "12470", "locale": "zh-CN", "text": "预订早上出发的机票", "gold": "Ticket"}
+{"id": "8146", "locale": "es-ES", "text": "cancela mi reunión del catorce", "gold": "Cancel"}
+{"id": "5565", "locale": "fr-FR", "text": "est-ce que ben et jen se sont remis ensemble", "gold": "News"}
+{"id": "9391", "locale": "zh-CN", "text": "请打开我的 f. m. 电台并放九百八十七", "gold": "Radio"}
+{"id": "2514", "locale": "ja-JP", "text": "今週の天気はどうですか", "gold": "Weather"}
+{"id": "6120", "locale": "en-US", "text": "hey olly what time is it in orlando florida", "gold": "Clock"}
+{"id": "16512", "locale": "ja-JP", "text": "母に明日買い物に行きたいとメールする", "gold": "Send"}

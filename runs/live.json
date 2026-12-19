@@ -1,0 +1,25 @@
+{
+  "release": {
+    "n": 192,
+    "correct": 174,
+    "valid": 191,
+    "agreement": 184
+  },
+  "ridge_export": {
+    "n": 192,
+    "correct": 173,
+    "valid": 192,
+    "agreement": 191
+  },
+  "ink": {
+    "n": 192,
+    "correct": 147,
+    "valid": 192,
+    "agreement": 185
+  },
+  "chat": {
+    "n": 16,
+    "ridge_same": 16,
+    "same": 16
+  }
+}

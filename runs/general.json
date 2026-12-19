@@ -1,0 +1,98 @@
+[
+  {
+    "prompt": "Give just the answer to 17 + 26.",
+    "student": "43",
+    "ridge": "43",
+    "original": "43"
+  },
+  {
+    "prompt": "Translate \"good evening\" into French. Just the translation.",
+    "student": "Bonsoir.",
+    "ridge": "Bonsoir.",
+    "original": "Bonsoir."
+  },
+  {
+    "prompt": "In what country is Kyoto? Answer with the country name.",
+    "student": "Japan",
+    "ridge": "Japan",
+    "original": "Japan"
+  },
+  {
+    "prompt": "Return the letters C A B in alphabetical order, separated by commas.",
+    "student": "C, A, B",
+    "ridge": "C, A, B",
+    "original": "C, A, B"
+  },
+  {
+    "prompt": "Name the planet closest to the Sun.",
+    "student": "Mercury.",
+    "ridge": "Mercury.",
+    "original": "Mercury."
+  },
+  {
+    "prompt": "Return a single JSON object with an integer key named count set to 7.",
+    "student": "{\"count\": 7}",
+    "ridge": "{\"count\": 7}",
+    "original": "{\"count\": 7}"
+  },
+  {
+    "prompt": "What is 5 factorial? Just the number.",
+    "student": "120",
+    "ridge": "120",
+    "original": "120"
+  },
+  {
+    "prompt": "What color is the sky on a clear day? Answer in one word.",
+    "student": "Blue.",
+    "ridge": "Blue.",
+    "original": "Blue."
+  },
+  {
+    "prompt": "¿Cuál es la capital de Perú? Responde en una palabra.",
+    "student": "Lima",
+    "ridge": "Lima",
+    "original": "Lima"
+  },
+  {
+    "prompt": "Write the word Music and nothing else.",
+    "student": "Music",
+    "ridge": "Music",
+    "original": "Music"
+  },
+  {
+    "prompt": "Repeat exactly: Weather",
+    "student": "Weather",
+    "ridge": "Weather",
+    "original": "Weather"
+  },
+  {
+    "prompt": "Output just this word: Agenda",
+    "student": "Agenda",
+    "ridge": "Agenda",
+    "original": "Agenda"
+  },
+  {
+    "prompt": "Repeat exactly: Ticket",
+    "student": "Ticket",
+    "ridge": "Ticket",
+    "original": "Ticket"
+  },
+  {
+    "prompt": "What does a calendar do? Answer in one sentence.",
+    "student": "A calendar organizes days, weeks, and months to help people track time, schedule events, and plan activities.",
+    "ridge": "A calendar organizes days, weeks, and months to help people track time, schedule events, and plan activities.",
+    "original": "A calendar organizes days, weeks, and months to help people track time, schedule events, and plan activities."
+  },
+  {
+    "prompt": "Give me one tip for taking care of a houseplant.",
+    "student": "One simple tip is to check the soil moisture before watering. Stick your finger about an inch into the soil; if it feels dry, it’s time to water. If it’s still damp, wait a day or two. This helps prevent overwatering, which is one of the most",
+    "ridge": "One simple tip is to check the soil moisture before watering. Stick your finger about an inch into the soil; if it feels dry, it’s time to water. If it’s still damp, wait a day or two. This helps prevent overwatering, which is one of the most",
+    "original": "One simple tip is to check the soil moisture before watering. Stick your finger about an inch into the soil; if it feels dry, it’s time to water. If it’s still damp, wait a day or two. This helps prevent overwatering, which is one of the most"
+  },
+  {
+    "prompt": "Define gravity for a child in a sentence.",
+    "student": "Gravity is the invisible force that pulls everything with mass toward each other, like how a ball falls down to the ground instead of floating up.",
+    "ridge": "Gravity is the invisible force that pulls everything with mass toward each other, like how a ball falls down to the ground instead of floating up.",
+    "original": "Gravity is the invisible force that pulls everything with mass toward each other, like how a ball falls down to the ground instead of floating up."
+  }
+]

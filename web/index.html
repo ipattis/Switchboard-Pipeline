@@ -1,0 +1,231 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Switchboard · Inkling 2 Mini</title>
+    <link rel="icon" href="/icon.svg" />
+    <link rel="stylesheet" href="/style.css" />
+    <script src="/app.js" defer></script>
+  </head>
+  <body>
+    <header>
+      <div class="wrap head">
+        <div class="brand">
+          <img src="/icon.svg" alt="" width="37" height="37" />Switchboard
+        </div>
+        <nav>
+          <button data-tab="studio" aria-pressed="true">Router</button
+          ><button data-tab="transfer" aria-pressed="false">Transfer</button
+          ><button data-tab="results" aria-pressed="false">Evaluation</button>
+        </nav>
+        <div id="status" role="status">Connecting</div>
+      </div>
+    </header>
+    <main class="wrap">
+      <section id="studio">
+        <div class="intro">
+          <div>
+            <div class="eyebrow">
+              Inkling 2 Mini &nbsp; / &nbsp; Gemma 4 distillation
+            </div>
+            <h1>Where should this go?</h1>
+            <p>
+              Enter a request in any language. The model picks one of 16
+              destinations.
+            </p>
+          </div>
+          <button id="score" class="score" hidden></button>
+        </div>
+        <div class="workbench">
+          <div class="source">
+            <div class="overline">
+              <span>Incoming request</span
+              ><button id="shuffle" title="Choose another example">
+                Shuffle ↻
+              </button>
+            </div>
+            <textarea
+              dir="auto"
+              id="text"
+              aria-label="Incoming request"
+              maxlength="400"
+              rows="4"
+              placeholder="Type a short request…"
+            >
+¿Qué tengo en mi calendario mañana?</textarea
+            >
+            <div class="examples" id="examples"></div>
+            <div class="controls">
+              <label
+                ><input type="checkbox" id="compare" /> Compare models</label
+              >
+              <button id="go" class="primary">
+                Route request <span>↗</span>
+              </button>
+            </div>
+          </div>
+          <div class="receiver" id="receiver">
+            <div class="overline">
+              <select id="edition" aria-label="Student model">
+                <option value="ridge_export">Switchboard · Ridge</option>
+                <option value="release">Switchboard · LoRA</option></select
+              ><span id="timer"></span>
+            </div>
+            <div id="readout" role="status" aria-live="polite">
+              <h2 id="answer">Ready</h2>
+              <p id="desc">Run the router to light up a destination.</p>
+            </div>
+            <div id="ports"></div>
+          </div>
+        </div>
+        <div class="note">
+          <span
+            >Local inference · Classification only. No actions are taken.</span
+          ><span>⌘ + Enter to run</span>
+        </div>
+        <div id="comparisons" hidden>
+          <h2>Live comparison</h2>
+          <p>
+            Each response comes from oMLX. The first request includes model
+            loading time.
+          </p>
+          <div class="table">
+            <table>
+              <thead>
+                <tr>
+                  <th>Model</th>
+                  <th>Prompt</th>
+                  <th>Output</th>
+                  <th>Input tokens</th>
+                  <th>Elapsed</th>
+                </tr>
+              </thead>
+              <tbody id="compareRows"></tbody>
+            </table>
+          </div>
+        </div>
+        <details>
+          <summary>Explore the 16 destinations</summary>
+          <div id="directory"></div>
+        </details>
+      </section>
+      <section id="results" hidden>
+        <div class="intro">
+          <div>
+            <div class="eyebrow">
+              Held-out evaluation &nbsp; / &nbsp; Amazon MASSIVE 1.1
+            </div>
+            <h1>What changed?</h1>
+            <p id="summary"></p>
+          </div>
+        </div>
+        <div id="benchmark"></div>
+        <div id="details" hidden>
+          <h2>By language</h2>
+          <p>
+            Four languages were excluded from post-training. Each language has
+            192 test requests.
+          </p>
+          <div class="table">
+            <table>
+              <thead>
+                <tr>
+                  <th>Language</th>
+                  <th>Inkling · short</th>
+                  <th>Inkling · detailed</th>
+                  <th>Gemma</th>
+                  <th>LoRA</th>
+                  <th>Ridge</th>
+                  <th>Ridge vs. short</th>
+                </tr>
+              </thead>
+              <tbody id="languages"></tbody>
+            </table>
+          </div>
+          <h2>Inspect the predictions</h2>
+          <div class="filters">
+            <select id="filter" aria-label="Outcome">
+              <option value="all">All outcomes</option>
+              <option value="wins">Fixed by Ridge</option>
+              <option value="losses">Lost after Ridge</option>
+              <option value="errors">All Ridge errors</option>
+            </select>
+            <select id="locale" aria-label="Language">
+              <option value="all">All languages</option>
+            </select>
+            <span id="count"></span>
+          </div>
+          <div class="table">
+            <table>
+              <thead>
+                <tr>
+                  <th>Request · click to try</th>
+                  <th>Gold</th>
+                  <th>Original</th>
+                  <th>Teacher</th>
+                  <th>LoRA</th>
+                  <th>Ridge</th>
+                </tr>
+              </thead>
+              <tbody id="cases"></tbody>
+            </table>
+          </div>
+          <div class="paging">
+            <button id="prev">← Back</button><span id="page"></span
+            ><button id="next">Next →</button>
+          </div>
+        </div>
+      </section>
+      <section id="transfer" hidden>
+        <div class="intro">
+          <div>
+            <div class="eyebrow">Distillation · 3,072 training requests</div>
+            <h1>Inside the transfer</h1>
+            <p>
+              Inspect the label scores Gemma supplied and see how the two edits
+              change Inkling’s answer.
+            </p>
+          </div>
+        </div>
+        <div class="filters">
+          <select id="trainingLocale" aria-label="Training language">
+            <option value="">All languages</option>
+          </select>
+          <select id="disagree" aria-label="Teacher and student matching">
+            <option value="different">Teacher disagrees with original</option>
+            <option value="all">All training examples</option>
+          </select>
+          <button id="try">Try in router ↗</button>
+        </div>
+        <div id="lesson">
+          <div id="sourceInfo" class="eyebrow"></div>
+          <div id="phrase" dir="auto"></div>
+          <div id="distribution"></div>
+          <div class="paging">
+            <button id="prior">← Previous</button><span id="lessonIndex"></span
+            ><button id="after">Next →</button>
+          </div>
+        </div>
+        <h2>What the model learned from</h2>
+        <p>
+          Gemma received definitions for each category, while Inkling received
+          only the names. Ridge learned from Gemma’s top choice. LoRA learned
+          from its distribution across all 16 words, softened at temperature 2.
+          Both edits changed only the corresponding output rows.
+        </p>
+        <p class="explain">
+          Each column shows the three leading labels, normalized across all 16
+          options. Gemma uses the training temperature and the other columns use
+          temperature 1. These are model preferences, not calibrated
+          probabilities. Student edits are replayed on saved training
+          activations. See Evaluation for results on separate test requests.
+        </p>
+      </section>
+      <footer>
+        Switchboard &nbsp; / &nbsp; Local model lab
+        <span>Inkling 2 Mini · oQ4e</span>
+      </footer>
+    </main>
+  </body>
+</html>
